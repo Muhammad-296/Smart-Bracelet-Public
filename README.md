@@ -4,7 +4,7 @@
 
 SmartTrack is a STEM wearable prototype built around a Raspberry Pi 3B+, a custom KiCad sensor carrier, and a 3D-printed enclosure. It collects motion, optical, and GPS signals, runs activity inference on the Pi, and sends telemetry to a Firebase dashboard over Wi-Fi.
 
-**Project visuals** · [Play the overview](docs/media/smarttrack-overview.gif) · [Exterior render](Mechanical/Enclosure_v20_Centered_R6/Exterior_Preview.png) · [Assembly render](Mechanical/Enclosure_v20_Centered_R6/Assembly_Preview.png) · [PCB render](Hardware/SmartTrack_R6/SmartTrack_R6_Board.png)
+**Project visuals** · [Prototype photo](#physical-prototype) · [Play the overview](docs/media/smarttrack-overview.gif) · [Exterior render](Mechanical/Enclosure_v20_Centered_R6/Exterior_Preview.png) · [Assembly render](Mechanical/Enclosure_v20_Centered_R6/Assembly_Preview.png) · [PCB render](Hardware/SmartTrack_R6/SmartTrack_R6_Board.png)
 
 ## Documentation chapters
 
@@ -15,6 +15,12 @@ SmartTrack is a STEM wearable prototype built around a Raspberry Pi 3B+, a custo
 | ![03](docs/media/chapters/03.png) | [Enclosure and assembly](Mechanical/Enclosure_v20_Centered_R6/START_HERE.md) | Inspect the CAD, choose print files, and dry-fit the stack. |
 | ![04](docs/media/chapters/04.png) | [Software and dashboard](Software/STEM_Final_Project/README.md) | Set up the Pi service, preview the dashboard, and find model artifacts. |
 | ![05](docs/media/chapters/05.png) | [Validation and troubleshooting](docs/validation.md) | Run the software checks and verify the assembled prototype in stages. |
+
+## Physical prototype
+
+<a href="docs/media/smarttrack-prototype.jpeg"><img src="docs/media/smarttrack-prototype.jpeg" width="360" alt="Assembled SmartTrack enclosure and USB cable on a workbench in front of the dashboard on a laptop"></a>
+
+The assembled SmartTrack prototype beside the dashboard on a laptop. Select the photo to open it at full size.
 
 ## 01. System overview
 
