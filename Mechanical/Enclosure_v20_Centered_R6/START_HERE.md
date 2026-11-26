@@ -70,6 +70,8 @@ Plan positions come from Raspberry Pi's [board drawing](https://pip-assets.raspb
 
 ## Fit checks
 
+See the [assembled prototype photo](../../README.md#physical-prototype) for a reference alongside the CAD views above.
+
 Check the actual cables against the listed envelopes and confirm you can release the RJ45 latch. Check the actual sensor heights, cable and retainer fit, strap fit, and fastening before printing the wearable assembly. The watch bands and spring bars are shown as purchased-hardware references.
 
 **Next** · [Set up the Pi service and dashboard →](../../Software/STEM_Final_Project/README.md)

@@ -44,6 +44,8 @@ Use Pi physical pin 2 or 4 for 5 V and GND at a ground pin such as 6 or 9. J2 SD
 
 ## First power-on
 
+The MPU6050 supplies the acceleration and rotation samples used by the Pi’s activity classifier. See the [animated motion-to-prediction walkthrough](../../Software/STEM_Final_Project/README.md#from-motion-to-a-prediction).
+
 > [!CAUTION]
 > Disconnect power before moving wires. Check the 5 V supply polarity and confirm 3.3 V logic on Pi-facing signals. At J6, use the physical silkscreen order described above.
 

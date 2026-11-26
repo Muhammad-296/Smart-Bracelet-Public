@@ -4,7 +4,7 @@
 
 **A STEM wearable prototype with a custom sensor board, a 3D-printed enclosure, and a live dashboard.** SmartTrack collects motion, optical, and GPS signals, runs activity inference on a Raspberry Pi 3B+, and sends telemetry to Firebase over Wi-Fi.
 
-**Explore** · [Build guides](#documentation-chapters) · [Prototype photo](#physical-prototype) · [System diagram](#01-system-overview) · [Design files](#design-files-at-a-glance)
+**Explore** · [Build guides](#documentation-chapters) · [Prototype photo](#physical-prototype) · [System diagram](#01-system-overview) · [AI results](#activity-model-at-a-glance) · [Design files](#design-files-at-a-glance)
 
 > [!TIP]
 > Building your own unit? Start with the [wiring and power checks](Hardware/SmartTrack_R6/README.md#first-power-on), follow the [assembly sequence](Mechanical/Enclosure_v20_Centered_R6/START_HERE.md#print-and-assemble), then run the [bench checklist](docs/validation.md#verify-the-running-prototype).
@@ -61,6 +61,14 @@ The R6 carrier connects the sensors to the Pi. The Pi records locally, applies a
 
 > [!IMPORTANT]
 > SmartTrack is a prototype. Its displayed pulse and SpO₂ values include a randomized, motion-dependent baseline. Connectivity-based presence and GPS status are separate signals. Use the displayed readings and alerts for demonstrations only.
+
+### Activity model at a glance
+
+The Pi’s 60-tree random forest classifies motion as **stationary**, **walking**, **running**, or **other**. The held-out evaluation reached **90.39% accuracy** and **90.23% balanced accuracy** across 4,560 windows from two adults in the public dataset. Bracelet performance remains unmeasured.
+
+[![Held-out accuracy and majority-class baseline for the SmartTrack activity classifier](docs/media/activity-evaluation.png)](Software/STEM_Final_Project/README.md#how-it-was-evaluated)
+
+**See the details** · [Animated inference walkthrough](Software/STEM_Final_Project/README.md#from-motion-to-a-prediction) · [Confusion matrix](Software/STEM_Final_Project/README.md#where-the-model-makes-mistakes) · [Bench validation](docs/validation.md#verify-the-running-prototype)
 
 ### Repository layout
 

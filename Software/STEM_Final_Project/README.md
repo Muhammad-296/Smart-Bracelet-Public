@@ -86,7 +86,13 @@ The dashboard derives its presence display from the reported Wi-Fi and GPS recei
 
 SmartTrack ships with a **random forest activity classifier**. It learns patterns from labeled accelerometer and gyroscope data to classify motion as **stationary**, **walking**, **running**, or **other**. The model runs on the Raspberry Pi. Firebase relays the results to the dashboard.
 
+**Explore the model** · [How inference works](#from-motion-to-a-prediction) · [Evaluation graphs](#how-it-was-evaluated) · [Other models and rules](#other-models-and-rule-based-outputs)
+
 ### From motion to a prediction
+
+[![Four-stage animation showing how SmartTrack samples motion, extracts features, scores classes, and reports activity](../../docs/media/activity-inference.gif)](../../docs/media/activity-inference.gif)
+
+The animation plays once. Open the image to replay it, or follow the steps below.
 
 1. **Sample motion.** The Pi reads timestamped acceleration and angular velocity from the MPU6050. For the shipped forest, the runtime resamples about four seconds of continuous motion to 200 points at 50 Hz. It waits for a usable window when sampling gaps are too large.
 2. **Summarize the window.** The classifier uses eight features. Four describe acceleration magnitude (mean, standard deviation, minimum, and maximum). The other four describe angular motion (gyroscope RMS), abrupt changes in acceleration (jerk RMS), cadence, and how regularly the motion repeats (periodicity). [Feature extraction](sensor_ai.py)
@@ -97,6 +103,8 @@ SmartTrack ships with a **random forest activity classifier**. It learns pattern
 
 Training used the UCI Daily and Sports Activities dataset. Windows from participants 1–6 were used for training and windows from participants 7–8 were reserved for testing. The participant split checks how the model handles people whose motion it did not see during training. [Training manifest](public_models/training_manifest.json) · [Participant split](public_models/activity_split.csv)
 
+![Held-out activity evaluation showing 90.39% accuracy, 90.23% balanced accuracy, and a 42.11% majority-class baseline](../../docs/media/activity-evaluation.png)
+
 | Held-out activity evaluation | Result |
 | --- | ---: |
 | Training windows | 13,680 |
@@ -105,8 +113,16 @@ Training used the UCI Daily and Sports Activities dataset. Windows from particip
 | Balanced accuracy, averaging recall across the four classes | **90.23%** |
 | Accuracy from always predicting the majority class | 42.11% |
 
+#### Where the model makes mistakes
+
+![Confusion matrix with actual classes in rows and predictions in columns. Correct predictions are 85.4% for other, 85.8% for running, 95.7% for stationary, and 94.0% for walking.](../../docs/media/activity-confusion-matrix.png)
+
+Each cell shows the count and percentage within its actual class. For example, the model correctly labeled **206 of 240 running windows** and labeled the remaining **34** as **other**. The matrix uses the highest-scoring class for every test window. The live dashboard’s 80% acceptance threshold can show some of those windows as **Uncertain** instead. [Evaluation data](public_models/activity_evaluation.json)
+
 > [!IMPORTANT]
 > These scores were measured on held-out adults in the public dataset. Performance on the assembled bracelet and on children is unmeasured. See the [activity evaluation report](public_models/activity_evaluation.json) for class-by-class results.
+
+To regenerate the visuals from the checked-in report, run `python docs/render_ai_visuals.py` from the repository root with Matplotlib and Pillow installed. [Figure generator](../../docs/render_ai_visuals.py)
 
 ### Other models and rule-based outputs
 

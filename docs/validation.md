@@ -15,7 +15,7 @@ Use the supplied design reports and software tests as a starting point. Then che
 | KiCad schematic and PCB | [ERC report](../Hardware/SmartTrack_R6/ERC.rpt) · [DRC report](../Hardware/SmartTrack_R6/DRC.rpt) | Verify soldering, continuity, power polarity, and signal levels. |
 | CAD solids and clearances | [CAD report](../Mechanical/Enclosure_v20_Centered_R6/validation.json) · [Dimension drawings](../Mechanical/Enclosure_v20_Centered_R6/Enclosure_v20_Dimensions.pdf) | Dry-fit populated boards, fasteners, and actual plugs. |
 | Print meshes | [Mesh report](../Mechanical/Enclosure_v20_Centered_R6/MESH_VALIDATION.json) | Inspect the sliced orientation, mating faces, and final fit. |
-| Models | [Evaluation and split artifacts](../Software/STEM_Final_Project/public_models/) | Use independently verified labels when evaluating new samples. |
+| Models | [Evaluation graphs and confusion matrix](../Software/STEM_Final_Project/README.md#how-it-was-evaluated) · [Participant split](../Software/STEM_Final_Project/public_models/activity_split.csv) | Use independently verified labels when evaluating new samples. |
 
 ## Run the software checks
 
