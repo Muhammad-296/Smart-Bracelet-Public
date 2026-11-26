@@ -1,0 +1,178 @@
+[
+  {
+    "file": "RIGID_PARTS\\01_Housing_PRINT_1.stl",
+    "triangles": 29828,
+    "watertight_edges": true,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "positive_volume_mm3": 89205.6338521154,
+    "dimensions_mm": [
+      140.0,
+      118.0,
+      80.0
+    ],
+    "lowest_z_mm": 0.0,
+    "quantity": 1,
+    "orientation_note": "Bottom rim and tabs toward bed. Clear support from the two cable-window roofs and upper bosses and finish eight D2.5 through-pilots with an M3 x 0.5 tap."
+  },
+  {
+    "file": "RIGID_PARTS\\02_Top_Cover_PRINT_1.stl",
+    "triangles": 18916,
+    "watertight_edges": true,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "positive_volume_mm3": 33411.67183414743,
+    "dimensions_mm": [
+      140.0,
+      100.0,
+      2.5
+    ],
+    "lowest_z_mm": 0.0,
+    "quantity": 1,
+    "orientation_note": "Flat underside down; recessed outer face up; normally no supports."
+  },
+  {
+    "file": "RIGID_PARTS\\03_Sensor_Base_PRINT_1.stl",
+    "triangles": 14248,
+    "watertight_edges": true,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "positive_volume_mm3": 71161.57569293698,
+    "dimensions_mm": [
+      140.0,
+      100.0,
+      7.0
+    ],
+    "lowest_z_mm": 0.0,
+    "quantity": 1,
+    "orientation_note": "Curved skin side down;supports required;BLANKactivewindow areas;measure andfinish windows before sensor use."
+  },
+  {
+    "file": "RIGID_PARTS\\04_Power_Bank_Holder_PRINT_1.stl",
+    "triangles": 1396,
+    "watertight_edges": true,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "positive_volume_mm3": 38147.87306313294,
+    "dimensions_mm": [
+      107.0,
+      72.0,
+      30.5
+    ],
+    "lowest_z_mm": 0.0,
+    "quantity": 1,
+    "orientation_note": "Rear loops toward bed and cavity open upward; supports under elevated floor/loops."
+  },
+  {
+    "file": "OPTIONAL_PARTS\\03B_Base_Concept_Windows_UNVERIFIED.stl",
+    "triangles": 14984,
+    "watertight_edges": true,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "positive_volume_mm3": 71148.9908982073,
+    "dimensions_mm": [
+      140.0,
+      100.0,
+      7.0
+    ],
+    "lowest_z_mm": 0.0,
+    "quantity": 1,
+    "orientation_note": "Alternative ONLY;6x6temperaturewindow are unverified guesses."
+  },
+  {
+    "file": "OPTIONAL_PARTS\\07_Temperature_Retainer_PRINT_2.stl",
+    "triangles": 1924,
+    "watertight_edges": true,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "positive_volume_mm3": 221.98460780232512,
+    "dimensions_mm": [
+      34.0,
+      6.0,
+      1.2
+    ],
+    "lowest_z_mm": 0.0,
+    "quantity": 2,
+    "orientation_note": "Flat underside down; M3 x 3 prototype fixings."
+  },
+  {
+    "file": "OPTIONAL_PARTS\\02B_Top_Cover_Clearance_Alternative.stl",
+    "triangles": 18916,
+    "watertight_edges": true,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "positive_volume_mm3": 33320.81668552684,
+    "dimensions_mm": [
+      140.0,
+      100.0,
+      2.5
+    ],
+    "lowest_z_mm": 0.0,
+    "quantity": 1,
+    "orientation_note": "Alternative only;HR20.95x14.97 andantenna19.45x6.40."
+  },
+  {
+    "file": "OPTIONAL_PARTS\\06_Button_Cap_PROTOTYPE_PRINT_1.stl",
+    "triangles": 628,
+    "watertight_edges": true,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "positive_volume_mm3": 136.05792720409758,
+    "dimensions_mm": [
+      7.6,
+      7.598,
+      3.0
+    ],
+    "lowest_z_mm": 0.0,
+    "quantity": 1,
+    "orientation_note": "Flat circular end down. Cap only; actual switch not supplied."
+  },
+  {
+    "file": "PLATE_LAYOUTS\\Plate_A_Housing.stl",
+    "triangles": 29828,
+    "watertight_edges": true,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "positive_volume_mm3": 89205.63667444224,
+    "dimensions_mm": [
+      140.0,
+      118.0,
+      80.0
+    ],
+    "lowest_z_mm": 0.0,
+    "quantity": 1,
+    "note": "1 printable part(s). Nominal 220 x 220 mm bed; check brim and keep-out zones."
+  },
+  {
+    "file": "PLATE_LAYOUTS\\Plate_B_Cover.stl",
+    "triangles": 18916,
+    "watertight_edges": true,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "positive_volume_mm3": 33411.672477437736,
+    "dimensions_mm": [
+      140.0,
+      100.0,
+      2.5
+    ],
+    "lowest_z_mm": 0.0,
+    "quantity": 1,
+    "note": "1 printable part(s). Nominal 220 x 220 mm bed; check brim and keep-out zones."
+  },
+  {
+    "file": "PLATE_LAYOUTS\\Plate_C_Base_and_Holder.stl",
+    "triangles": 15644,
+    "watertight_edges": true,
+    "nonmanifold_edges": 0,
+    "degenerate_triangles": 0,
+    "positive_volume_mm3": 109309.44954177491,
+    "dimensions_mm": [
+      140.0,
+      182.0,
+      30.5
+    ],
+    "lowest_z_mm": 0.0,
+    "quantity": 1,
+    "note": "2 printable part(s). Nominal 220 x 220 mm bed; check brim and keep-out zones."
+  }
+]

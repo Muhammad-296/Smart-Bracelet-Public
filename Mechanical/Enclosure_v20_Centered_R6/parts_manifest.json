@@ -1,0 +1,1271 @@
+[
+  {
+    "name": "01_Main_Housing",
+    "color": [
+      0.105,
+      0.16,
+      0.21
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "mechanical",
+    "note": "140x100x80; 22mmwatchlugs;gap22.4;ears3.6;springbartipbore1.2;axisY55.0Z3.5; Pi front and right cable access windows;cornerbossD16R8clippedtooutline;16triangulargussets8mmreach;8 M3 x 0.5 tap locations; D2.5 through-pilots; D3.5 x 0.5 entry chamfers; 0.35 mm recessed side bands"
+  },
+  {
+    "name": "02_Top_Cover",
+    "color": [
+      0.8,
+      0.86,
+      0.89
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "mechanical",
+    "note": "Four recessed lid accents, 1.8 wide x 0.4 deep; nominal HR 20.35 x 14.37; antenna 18.85 x 5.80"
+  },
+  {
+    "name": "06_Curved_Sensor_Base",
+    "color": [
+      0.18,
+      0.21,
+      0.25
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "mechanical",
+    "note": "R140;center3;TEMPpocket22.1x14.2x2;HRmovedtotop;TEMPwindow6x6UNVERIFIED"
+  },
+  {
+    "name": "35_Sensor_Retainer_TEMP_-5.5",
+    "color": [
+      0.18,
+      0.21,
+      0.25
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "mechanical",
+    "note": "Printable retainer;allow0.2mmfoam/fit adjustment;prototype"
+  },
+  {
+    "name": "36_Retainer_Screw_TEMP_4_-5.5",
+    "color": [
+      0.5,
+      0.52,
+      0.54
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "M3 x 3 low-head screw concept; D2.5 pilot; verify holding strength in printed base"
+  },
+  {
+    "name": "36_Retainer_Screw_TEMP_32_-5.5",
+    "color": [
+      0.5,
+      0.52,
+      0.54
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "M3 x 3 low-head screw concept; D2.5 pilot; verify holding strength in printed base"
+  },
+  {
+    "name": "35_Sensor_Retainer_TEMP_5.5",
+    "color": [
+      0.18,
+      0.21,
+      0.25
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "mechanical",
+    "note": "Printable retainer;allow0.2mmfoam/fit adjustment;prototype"
+  },
+  {
+    "name": "36_Retainer_Screw_TEMP_4_5.5",
+    "color": [
+      0.5,
+      0.52,
+      0.54
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "M3 x 3 low-head screw concept; D2.5 pilot; verify holding strength in printed base"
+  },
+  {
+    "name": "36_Retainer_Screw_TEMP_32_5.5",
+    "color": [
+      0.5,
+      0.52,
+      0.54
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "M3 x 3 low-head screw concept; D2.5 pilot; verify holding strength in printed base"
+  },
+  {
+    "name": "07_Pad_-46.0_-15",
+    "color": [
+      0.3,
+      0.3,
+      0.31
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "soft",
+    "note": "1mm conformal padding concept"
+  },
+  {
+    "name": "07_Pad_-46.0_15",
+    "color": [
+      0.3,
+      0.3,
+      0.31
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "soft",
+    "note": "1mm conformal padding concept"
+  },
+  {
+    "name": "07_Pad_46.0_-15",
+    "color": [
+      0.3,
+      0.3,
+      0.31
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "soft",
+    "note": "1mm conformal padding concept"
+  },
+  {
+    "name": "07_Pad_46.0_15",
+    "color": [
+      0.3,
+      0.3,
+      0.31
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "soft",
+    "note": "1mm conformal padding concept"
+  },
+  {
+    "name": "08_Watch_Strap_Long_-45.0",
+    "color": [
+      0.04,
+      0.1,
+      0.18
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "soft",
+    "note": "22mmnominalstrap;openflatfitreference;purchaseflexibleband;lengthnotcustomfitted"
+  },
+  {
+    "name": "46_Spring_Bar_-45.0_1",
+    "color": [
+      0.65,
+      0.68,
+      0.7
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "22mmnominalspringbar;barrelD1.8;tipsD1.0;extended25assumed;buyandmeasure"
+  },
+  {
+    "name": "08_Watch_Strap_Short_-45.0",
+    "color": [
+      0.04,
+      0.1,
+      0.18
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "soft",
+    "note": "22mmnominalstrap;openflatfitreference;purchaseflexibleband;lengthnotcustomfitted"
+  },
+  {
+    "name": "46_Spring_Bar_-45.0_-1",
+    "color": [
+      0.65,
+      0.68,
+      0.7
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "22mmnominalspringbar;barrelD1.8;tipsD1.0;extended25assumed;buyandmeasure"
+  },
+  {
+    "name": "09_Watch_Buckle_-45.0",
+    "color": [
+      0.4,
+      0.43,
+      0.47
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": "Purchasedbuckleframevisual;closuremechanismnotfullymodeled"
+  },
+  {
+    "name": "47_Watch_Keeper_-45.0",
+    "color": [
+      0.04,
+      0.1,
+      0.18
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "soft",
+    "note": "Flexiblekeeperreference;purchasewithstrap"
+  },
+  {
+    "name": "08_Watch_Strap_Long_45.0",
+    "color": [
+      0.04,
+      0.1,
+      0.18
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "soft",
+    "note": "22mmnominalstrap;openflatfitreference;purchaseflexibleband;lengthnotcustomfitted"
+  },
+  {
+    "name": "46_Spring_Bar_45.0_1",
+    "color": [
+      0.65,
+      0.68,
+      0.7
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "22mmnominalspringbar;barrelD1.8;tipsD1.0;extended25assumed;buyandmeasure"
+  },
+  {
+    "name": "08_Watch_Strap_Short_45.0",
+    "color": [
+      0.04,
+      0.1,
+      0.18
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "soft",
+    "note": "22mmnominalstrap;openflatfitreference;purchaseflexibleband;lengthnotcustomfitted"
+  },
+  {
+    "name": "46_Spring_Bar_45.0_-1",
+    "color": [
+      0.65,
+      0.68,
+      0.7
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "22mmnominalspringbar;barrelD1.8;tipsD1.0;extended25assumed;buyandmeasure"
+  },
+  {
+    "name": "09_Watch_Buckle_45.0",
+    "color": [
+      0.4,
+      0.43,
+      0.47
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": "Purchasedbuckleframevisual;closuremechanismnotfullymodeled"
+  },
+  {
+    "name": "47_Watch_Keeper_45.0",
+    "color": [
+      0.04,
+      0.1,
+      0.18
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "soft",
+    "note": "Flexiblekeeperreference;purchasewithstrap"
+  },
+  {
+    "name": "10_Power_Bank_Holder",
+    "color": [
+      0.08,
+      0.15,
+      0.24
+    ],
+    "offset": [
+      -45.0,
+      -56.9,
+      -45
+    ],
+    "rotation": [
+      [
+        1,
+        0,
+        0
+      ],
+      90
+    ],
+    "category": "mechanical",
+    "note": "Assumes100x65x20bank;cavity102x67;rearloops24mmclearwidthfor22mmband;bankassumed;holderseparateaccessoryinopenassembly"
+  },
+  {
+    "name": "11_Power_Bank_ASSUMED",
+    "color": [
+      0.1,
+      0.11,
+      0.13
+    ],
+    "offset": [
+      -45.0,
+      -56.9,
+      -45
+    ],
+    "rotation": [
+      [
+        1,
+        0,
+        0
+      ],
+      90
+    ],
+    "category": "hardware_placeholder",
+    "note": "100x65x20 assumed bank,not a product model"
+  },
+  {
+    "name": "12_Power_Bank_Retaining_Band",
+    "color": [
+      0.02,
+      0.07,
+      0.12
+    ],
+    "offset": [
+      -45.0,
+      -56.9,
+      -45
+    ],
+    "rotation": [
+      [
+        1,
+        0,
+        0
+      ],
+      90
+    ],
+    "category": "soft",
+    "note": "Elastic band;intentional contact with holder"
+  },
+  {
+    "name": "37_Pi_Lower_Standoff_-39_-24.5",
+    "color": [
+      0.64,
+      0.56,
+      0.32
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "25 mm mixed-thread standoff, M3 female at base and M2.5 female at Pi; threads represented by pilots"
+  },
+  {
+    "name": "38_Pi_Upper_Standoff_-39_-24.5",
+    "color": [
+      0.64,
+      0.56,
+      0.32
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "25 mm mixed-thread standoff, M2.5 male at Pi and M3 female at top; stud 3.5 mm"
+  },
+  {
+    "name": "39_Base_Stack_Screw_-39_-24.5",
+    "color": [
+      0.5,
+      0.52,
+      0.54
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "M3 x 8 into lower standoff; low head D5.5 x 1.2; check seating"
+  },
+  {
+    "name": "40_Upper_PCB_Screw_-39_-24.5",
+    "color": [
+      0.5,
+      0.52,
+      0.54
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "M3 x 5 into straight upper standoff; check head and thread depth"
+  },
+  {
+    "name": "37_Pi_Lower_Standoff_-39_24.5",
+    "color": [
+      0.64,
+      0.56,
+      0.32
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "25 mm mixed-thread standoff, M3 female at base and M2.5 female at Pi; threads represented by pilots"
+  },
+  {
+    "name": "38_Pi_Upper_Standoff_-39_24.5",
+    "color": [
+      0.64,
+      0.56,
+      0.32
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "25 mm mixed-thread standoff, M2.5 male at Pi and M3 female at top; stud 3.5 mm"
+  },
+  {
+    "name": "39_Base_Stack_Screw_-39_24.5",
+    "color": [
+      0.5,
+      0.52,
+      0.54
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "M3 x 8 into lower standoff; low head D5.5 x 1.2; check seating"
+  },
+  {
+    "name": "40_Upper_PCB_Screw_-39_24.5",
+    "color": [
+      0.5,
+      0.52,
+      0.54
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "M3 x 5 into straight upper standoff; check head and thread depth"
+  },
+  {
+    "name": "37_Pi_Lower_Standoff_19_-24.5",
+    "color": [
+      0.64,
+      0.56,
+      0.32
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "25 mm mixed-thread standoff, M3 female at base and M2.5 female at Pi; threads represented by pilots"
+  },
+  {
+    "name": "38_Pi_Upper_Standoff_19_-24.5",
+    "color": [
+      0.64,
+      0.56,
+      0.32
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "25 mm mixed-thread standoff, M2.5 male at Pi and M3 female at top; stud 3.5 mm"
+  },
+  {
+    "name": "39_Base_Stack_Screw_19_-24.5",
+    "color": [
+      0.5,
+      0.52,
+      0.54
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "M3 x 8 into lower standoff; low head D5.5 x 1.2; check seating"
+  },
+  {
+    "name": "40_Upper_PCB_Screw_19_-24.5",
+    "color": [
+      0.5,
+      0.52,
+      0.54
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "M3 x 5 into straight upper standoff; check head and thread depth"
+  },
+  {
+    "name": "37_Pi_Lower_Standoff_19_24.5",
+    "color": [
+      0.64,
+      0.56,
+      0.32
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "25 mm mixed-thread standoff, M3 female at base and M2.5 female at Pi; threads represented by pilots"
+  },
+  {
+    "name": "38_Pi_Upper_Standoff_19_24.5",
+    "color": [
+      0.64,
+      0.56,
+      0.32
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "25 mm mixed-thread standoff, M2.5 male at Pi and M3 female at top; stud 3.5 mm"
+  },
+  {
+    "name": "39_Base_Stack_Screw_19_24.5",
+    "color": [
+      0.5,
+      0.52,
+      0.54
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "M3 x 8 into lower standoff; low head D5.5 x 1.2; check seating"
+  },
+  {
+    "name": "40_Upper_PCB_Screw_19_24.5",
+    "color": [
+      0.5,
+      0.52,
+      0.54
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "M3 x 5 into straight upper standoff; check head and thread depth"
+  },
+  {
+    "name": "13_Pi3B_Plus_PCB_NOMINAL",
+    "color": [
+      0.05,
+      0.43,
+      0.22
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": "85 x 56, R3 board corners; 4 x D2.75 holes, 58 x 49 pitch; 1.6 thickness assumed"
+  },
+  {
+    "name": "14_Pi_Port_Micro_USB",
+    "color": [
+      0.65,
+      0.67,
+      0.69
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": "Socket envelope from Raspberry Pi board outline and case drawings"
+  },
+  {
+    "name": "14_Pi_Port_HDMI",
+    "color": [
+      0.65,
+      0.67,
+      0.69
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": "Socket envelope from Raspberry Pi board outline and case drawings"
+  },
+  {
+    "name": "14_Pi_Port_AV",
+    "color": [
+      0.65,
+      0.67,
+      0.69
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": "Socket envelope from Raspberry Pi board outline and case drawings"
+  },
+  {
+    "name": "14_Pi_Port_RJ45",
+    "color": [
+      0.65,
+      0.67,
+      0.69
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": "Socket envelope from Raspberry Pi board outline and case drawings"
+  },
+  {
+    "name": "14_Pi_Port_USB_A_bank_1",
+    "color": [
+      0.65,
+      0.67,
+      0.69
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": "Socket envelope from Raspberry Pi board outline and case drawings"
+  },
+  {
+    "name": "14_Pi_Port_USB_A_bank_2",
+    "color": [
+      0.65,
+      0.67,
+      0.69
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": "Socket envelope from Raspberry Pi board outline and case drawings"
+  },
+  {
+    "name": "15_GPIO_Envelope",
+    "color": [
+      0.1,
+      0.1,
+      0.1
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": ""
+  },
+  {
+    "name": "16_Pi_CPU_Envelope",
+    "color": [
+      0.22,
+      0.23,
+      0.24
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": ""
+  },
+  {
+    "name": "18_SmartTrack_R6_Carrier",
+    "color": [
+      0.07,
+      0.32,
+      0.46
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": "R6 routed KiCad board; 85 x 56 x 1.6; centered X/Y; four D3.4 holes on the Pi axes"
+  },
+  {
+    "name": "19_R6_Connector_J1",
+    "color": [
+      0.12,
+      0.16,
+      0.18
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": "KiCad courtyard; connector height estimated"
+  },
+  {
+    "name": "19_R6_Connector_J2",
+    "color": [
+      0.12,
+      0.16,
+      0.18
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": "KiCad courtyard; connector height estimated"
+  },
+  {
+    "name": "19_R6_Connector_J3",
+    "color": [
+      0.12,
+      0.16,
+      0.18
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": "KiCad courtyard; connector height estimated"
+  },
+  {
+    "name": "19_R6_Connector_J5",
+    "color": [
+      0.12,
+      0.16,
+      0.18
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": "KiCad courtyard; connector height estimated"
+  },
+  {
+    "name": "19_R6_Connector_J6",
+    "color": [
+      0.12,
+      0.16,
+      0.18
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": "KiCad courtyard; connector height estimated"
+  },
+  {
+    "name": "19_R6_Connector_J7",
+    "color": [
+      0.12,
+      0.16,
+      0.18
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": "KiCad courtyard; connector height estimated"
+  },
+  {
+    "name": "20_R6_MPU6050_Envelope",
+    "color": [
+      0.08,
+      0.3,
+      0.4
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": "R6 drawing footprint; socket and module heights estimated"
+  },
+  {
+    "name": "21_R6_GPS_Envelope",
+    "color": [
+      0.08,
+      0.3,
+      0.4
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": "R6 drawing footprint; socket and module heights estimated"
+  },
+  {
+    "name": "23_MAX30102_User_Footprint",
+    "color": [
+      0.05,
+      0.26,
+      0.55
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": "Topmounted;1.6boardand3.0activecomponentheightassumed;actualoffsetunknown"
+  },
+  {
+    "name": "24_Optical_Sensor_Envelope",
+    "color": [
+      0.04,
+      0.04,
+      0.05
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": "Assumedcentered7x7activearea;topabout0.1belowcoverface"
+  },
+  {
+    "name": "42_GPS_Antenna_User_Footprint",
+    "color": [
+      0.12,
+      0.13,
+      0.15
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": "User18.85x5.80plan;3.0heightASSUMED;placementconnectionnotverified"
+  },
+  {
+    "name": "27_Button_Cap",
+    "color": [
+      0.05,
+      0.05,
+      0.06
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "mechanical",
+    "note": "Cap only,not the electrical switch"
+  },
+  {
+    "name": "28_LED_Lens",
+    "color": [
+      0.05,
+      0.9,
+      0.15
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "mechanical",
+    "note": "Lens only"
+  },
+  {
+    "name": "29_Lid_Screw_-62.0_-44.0",
+    "color": [
+      0.5,
+      0.52,
+      0.54
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "M3 nominal,6mmunderhead,unthreaded representation"
+  },
+  {
+    "name": "30_Base_Screw_-62.0_-44.0",
+    "color": [
+      0.5,
+      0.52,
+      0.54
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "M3x8visual;headseatZ-4,counterbore6.2;verifyactualhardware"
+  },
+  {
+    "name": "29_Lid_Screw_-62.0_44.0",
+    "color": [
+      0.5,
+      0.52,
+      0.54
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "M3 nominal,6mmunderhead,unthreaded representation"
+  },
+  {
+    "name": "30_Base_Screw_-62.0_44.0",
+    "color": [
+      0.5,
+      0.52,
+      0.54
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "M3x8visual;headseatZ-4,counterbore6.2;verifyactualhardware"
+  },
+  {
+    "name": "29_Lid_Screw_62.0_-44.0",
+    "color": [
+      0.5,
+      0.52,
+      0.54
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "M3 nominal,6mmunderhead,unthreaded representation"
+  },
+  {
+    "name": "30_Base_Screw_62.0_-44.0",
+    "color": [
+      0.5,
+      0.52,
+      0.54
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "M3x8visual;headseatZ-4,counterbore6.2;verifyactualhardware"
+  },
+  {
+    "name": "29_Lid_Screw_62.0_44.0",
+    "color": [
+      0.5,
+      0.52,
+      0.54
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "M3 nominal,6mmunderhead,unthreaded representation"
+  },
+  {
+    "name": "30_Base_Screw_62.0_44.0",
+    "color": [
+      0.5,
+      0.52,
+      0.54
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "fastener",
+    "note": "M3x8visual;headseatZ-4,counterbore6.2;verifyactualhardware"
+  },
+  {
+    "name": "31_Power_Cable_CONCEPT",
+    "color": [
+      0.025,
+      0.025,
+      0.03
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "soft",
+    "note": "2.8mm diameter;route and bend radius illustrative"
+  },
+  {
+    "name": "32_Enclosure_Power_Plug",
+    "color": [
+      0.04,
+      0.04,
+      0.05
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": "Example straight Micro-USB plug body routed directly to the Pi"
+  },
+  {
+    "name": "33_Bank_Power_Plug",
+    "color": [
+      0.04,
+      0.04,
+      0.05
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": null,
+    "category": "hardware_placeholder",
+    "note": ""
+  }
+]

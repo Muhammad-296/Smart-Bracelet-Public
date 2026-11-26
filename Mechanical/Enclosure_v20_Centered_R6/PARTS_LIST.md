@@ -1,0 +1,80 @@
+# Assembly parts
+
+- 01_Main_Housing — 140x100x80; 22mmwatchlugs;gap22.4;ears3.6;springbartipbore1.2;axisY55.0Z3.5; Pi front and right cable access windows;cornerbossD16R8clippedtooutline;16triangulargussets8mmreach;8 M3 x 0.5 tap locations; D2.5 through-pilots; D3.5 x 0.5 entry chamfers; 0.35 mm recessed side bands
+- 02_Top_Cover — Four recessed lid accents, 1.8 wide x 0.4 deep; nominal HR 20.35 x 14.37; antenna 18.85 x 5.80
+- 06_Curved_Sensor_Base — R140;center3;TEMPpocket22.1x14.2x2;HRmovedtotop;TEMPwindow6x6UNVERIFIED
+- 35_Sensor_Retainer_TEMP_-5.5 — Printable retainer;allow0.2mmfoam/fit adjustment;prototype
+- 36_Retainer_Screw_TEMP_4_-5.5 — M3 x 3 low-head screw concept; D2.5 pilot; verify holding strength in printed base
+- 36_Retainer_Screw_TEMP_32_-5.5 — M3 x 3 low-head screw concept; D2.5 pilot; verify holding strength in printed base
+- 35_Sensor_Retainer_TEMP_5.5 — Printable retainer;allow0.2mmfoam/fit adjustment;prototype
+- 36_Retainer_Screw_TEMP_4_5.5 — M3 x 3 low-head screw concept; D2.5 pilot; verify holding strength in printed base
+- 36_Retainer_Screw_TEMP_32_5.5 — M3 x 3 low-head screw concept; D2.5 pilot; verify holding strength in printed base
+- 07_Pad_-46.0_-15 — 1mm conformal padding concept
+- 07_Pad_-46.0_15 — 1mm conformal padding concept
+- 07_Pad_46.0_-15 — 1mm conformal padding concept
+- 07_Pad_46.0_15 — 1mm conformal padding concept
+- 08_Watch_Strap_Long_-45.0 — 22mmnominalstrap;openflatfitreference;purchaseflexibleband;lengthnotcustomfitted
+- 46_Spring_Bar_-45.0_1 — 22mmnominalspringbar;barrelD1.8;tipsD1.0;extended25assumed;buyandmeasure
+- 08_Watch_Strap_Short_-45.0 — 22mmnominalstrap;openflatfitreference;purchaseflexibleband;lengthnotcustomfitted
+- 46_Spring_Bar_-45.0_-1 — 22mmnominalspringbar;barrelD1.8;tipsD1.0;extended25assumed;buyandmeasure
+- 09_Watch_Buckle_-45.0 — Purchasedbuckleframevisual;closuremechanismnotfullymodeled
+- 47_Watch_Keeper_-45.0 — Flexiblekeeperreference;purchasewithstrap
+- 08_Watch_Strap_Long_45.0 — 22mmnominalstrap;openflatfitreference;purchaseflexibleband;lengthnotcustomfitted
+- 46_Spring_Bar_45.0_1 — 22mmnominalspringbar;barrelD1.8;tipsD1.0;extended25assumed;buyandmeasure
+- 08_Watch_Strap_Short_45.0 — 22mmnominalstrap;openflatfitreference;purchaseflexibleband;lengthnotcustomfitted
+- 46_Spring_Bar_45.0_-1 — 22mmnominalspringbar;barrelD1.8;tipsD1.0;extended25assumed;buyandmeasure
+- 09_Watch_Buckle_45.0 — Purchasedbuckleframevisual;closuremechanismnotfullymodeled
+- 47_Watch_Keeper_45.0 — Flexiblekeeperreference;purchasewithstrap
+- 10_Power_Bank_Holder — Assumes100x65x20bank;cavity102x67;rearloops24mmclearwidthfor22mmband;bankassumed;holderseparateaccessoryinopenassembly
+- 11_Power_Bank_ASSUMED — 100x65x20 assumed bank,not a product model
+- 12_Power_Bank_Retaining_Band — Elastic band;intentional contact with holder
+- 37_Pi_Lower_Standoff_-39_-24.5 — 25 mm mixed-thread standoff, M3 female at base and M2.5 female at Pi; threads represented by pilots
+- 38_Pi_Upper_Standoff_-39_-24.5 — 25 mm mixed-thread standoff, M2.5 male at Pi and M3 female at top; stud 3.5 mm
+- 39_Base_Stack_Screw_-39_-24.5 — M3 x 8 into lower standoff; low head D5.5 x 1.2; check seating
+- 40_Upper_PCB_Screw_-39_-24.5 — M3 x 5 into straight upper standoff; check head and thread depth
+- 37_Pi_Lower_Standoff_-39_24.5 — 25 mm mixed-thread standoff, M3 female at base and M2.5 female at Pi; threads represented by pilots
+- 38_Pi_Upper_Standoff_-39_24.5 — 25 mm mixed-thread standoff, M2.5 male at Pi and M3 female at top; stud 3.5 mm
+- 39_Base_Stack_Screw_-39_24.5 — M3 x 8 into lower standoff; low head D5.5 x 1.2; check seating
+- 40_Upper_PCB_Screw_-39_24.5 — M3 x 5 into straight upper standoff; check head and thread depth
+- 37_Pi_Lower_Standoff_19_-24.5 — 25 mm mixed-thread standoff, M3 female at base and M2.5 female at Pi; threads represented by pilots
+- 38_Pi_Upper_Standoff_19_-24.5 — 25 mm mixed-thread standoff, M2.5 male at Pi and M3 female at top; stud 3.5 mm
+- 39_Base_Stack_Screw_19_-24.5 — M3 x 8 into lower standoff; low head D5.5 x 1.2; check seating
+- 40_Upper_PCB_Screw_19_-24.5 — M3 x 5 into straight upper standoff; check head and thread depth
+- 37_Pi_Lower_Standoff_19_24.5 — 25 mm mixed-thread standoff, M3 female at base and M2.5 female at Pi; threads represented by pilots
+- 38_Pi_Upper_Standoff_19_24.5 — 25 mm mixed-thread standoff, M2.5 male at Pi and M3 female at top; stud 3.5 mm
+- 39_Base_Stack_Screw_19_24.5 — M3 x 8 into lower standoff; low head D5.5 x 1.2; check seating
+- 40_Upper_PCB_Screw_19_24.5 — M3 x 5 into straight upper standoff; check head and thread depth
+- 13_Pi3B_Plus_PCB_NOMINAL — 85 x 56, R3 board corners; 4 x D2.75 holes, 58 x 49 pitch; 1.6 thickness assumed
+- 14_Pi_Port_Micro_USB — Socket envelope from Raspberry Pi board outline and case drawings
+- 14_Pi_Port_HDMI — Socket envelope from Raspberry Pi board outline and case drawings
+- 14_Pi_Port_AV — Socket envelope from Raspberry Pi board outline and case drawings
+- 14_Pi_Port_RJ45 — Socket envelope from Raspberry Pi board outline and case drawings
+- 14_Pi_Port_USB_A_bank_1 — Socket envelope from Raspberry Pi board outline and case drawings
+- 14_Pi_Port_USB_A_bank_2 — Socket envelope from Raspberry Pi board outline and case drawings
+- 15_GPIO_Envelope
+- 16_Pi_CPU_Envelope
+- 18_SmartTrack_R6_Carrier — R6 routed KiCad board; 85 x 56 x 1.6; centered X/Y; four D3.4 holes on the Pi axes
+- 19_R6_Connector_J1 — KiCad courtyard; connector height estimated
+- 19_R6_Connector_J2 — KiCad courtyard; connector height estimated
+- 19_R6_Connector_J3 — KiCad courtyard; connector height estimated
+- 19_R6_Connector_J5 — KiCad courtyard; connector height estimated
+- 19_R6_Connector_J6 — KiCad courtyard; connector height estimated
+- 19_R6_Connector_J7 — KiCad courtyard; connector height estimated
+- 20_R6_MPU6050_Envelope — R6 drawing footprint; socket and module heights estimated
+- 21_R6_GPS_Envelope — R6 drawing footprint; socket and module heights estimated
+- 23_MAX30102_User_Footprint — Topmounted;1.6boardand3.0activecomponentheightassumed;actualoffsetunknown
+- 24_Optical_Sensor_Envelope — Assumedcentered7x7activearea;topabout0.1belowcoverface
+- 42_GPS_Antenna_User_Footprint — User18.85x5.80plan;3.0heightASSUMED;placementconnectionnotverified
+- 27_Button_Cap — Cap only,not the electrical switch
+- 28_LED_Lens — Lens only
+- 29_Lid_Screw_-62.0_-44.0 — M3 nominal,6mmunderhead,unthreaded representation
+- 30_Base_Screw_-62.0_-44.0 — M3x8visual;headseatZ-4,counterbore6.2;verifyactualhardware
+- 29_Lid_Screw_-62.0_44.0 — M3 nominal,6mmunderhead,unthreaded representation
+- 30_Base_Screw_-62.0_44.0 — M3x8visual;headseatZ-4,counterbore6.2;verifyactualhardware
+- 29_Lid_Screw_62.0_-44.0 — M3 nominal,6mmunderhead,unthreaded representation
+- 30_Base_Screw_62.0_-44.0 — M3x8visual;headseatZ-4,counterbore6.2;verifyactualhardware
+- 29_Lid_Screw_62.0_44.0 — M3 nominal,6mmunderhead,unthreaded representation
+- 30_Base_Screw_62.0_44.0 — M3x8visual;headseatZ-4,counterbore6.2;verifyactualhardware
+- 31_Power_Cable_CONCEPT — 2.8mm diameter;route and bend radius illustrative
+- 32_Enclosure_Power_Plug — Example straight Micro-USB plug body routed directly to the Pi
+- 33_Bank_Power_Plug

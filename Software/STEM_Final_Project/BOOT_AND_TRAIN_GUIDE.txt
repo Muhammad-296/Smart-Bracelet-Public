@@ -1,0 +1,176 @@
+LATEST PULSE DISPLAY, FINGER DETECTION & ALARM BEHAVIOR (supersedes earlier notes)
+MAX30102 detects finger contact immediately (0.0s contact start) and clears
+estimates automatically when the finger is removed. Each new finger placement
+generates a distinct random baseline within MPU-coupled ranges:
+- MPU6050 Stationary: below 60 BPM (49.0-58.6 BPM), SpO2 96.5-99.4%.
+- MPU6050 Small Move: around 70 BPM (66.5-74.5 BPM).
+- MPU6050 Sudden Active: around 90 BPM (86.5-95.5 BPM).
+DISPLAY HOLD & ALARM RULE:
+- At or below 80 BPM (<=80): safe / NO pulse alarm; browser holds sample for 30s.
+- Above 80 BPM (>80): triggers an immediate GUI alarm (alert banner, card flash,
+  optional alert sound) and holds the >80 BPM display sample for 60s.
+- Upward band crossings (>80, >100, or MPU band changes) refresh immediately.
+- Main display shows 100+ above 100 with exact live estimate underneath.
+
+
+CAMPUS MAP AND PRESENCE
+The default map boundary is a 50 x 50 m square when enabled. Set the actual
+school centre to display a valid GPS fix on the map. Presence uses the Pi's
+Wi-Fi association and GPS module connection status.
+
+IN SCHOOL: both Wi-Fi and the GPS module are connected.
+STUDENT OUT: both are explicitly reported disconnected.
+UNKNOWN: mixed, missing or stale statuses.
+A connected GPS module searches for satellites and may have no position fix.
+The GPS signal-loss timer defaults to 45 seconds of zero reported satellites.
+
+STEM - SET UP ONCE, THEN POWER PI AND OPEN WEBSITE
+Pi: Raspberry Pi 3B+ with Raspberry Pi OS 64-bit and SSH enabled.
+
+THE NEXT BOOT
+After START_ALL.cmd passes its checks, you do not run laptop scripts again.
+Power the Pi; allow Linux/network startup; open the website on any Internet
+connection. The enabled systemd service automatically reads sensors, infers
+activity from the saved model, records raw data, evaluates alerts and uploads.
+No laptop, SSH session or retraining is needed for normal boots.
+
+ONE-TIME SETUP ON YOUR CURRENT LAPTOP
+1. Extract this project. Supply an authorized device config at
+   private/firebase.pi.json for a new Pi setup. Keep that file private.
+2. Power Pi and ensure its current Wi-Fi and laptop can reach each other.
+3. Open Command Prompt in this folder and run START_ALL.cmd with your Pi SSH target.
+   Enter SSH or sudo credentials privately if requested.
+4. It verifies already completed training (or downloads/trains if missing),
+   installs sensor/recording/inference boot service, sends cloud config without
+   path typing and checks for fresh Pi data in Firebase.
+5. STOP and read any failure. Verify fresh uploads in your configured dashboard.
+   Installation failure is reported as SETUP NOT COMPLETE, not success.
+6. If the IP changes, open CMD IN this folder and run:
+     START_ALL.cmd piuser@raspberrypi.local
+   A fixed local IP cannot work on all unrelated Wi-Fi subnets. Cloud identity
+   remains bracelet-01 across network changes.
+7. Existing I2C/UART configuration remains. Expected I2C: MAX30102=57, MPU=68.
+   GPS TX -> Pi RX GPIO15 physical pin10; common ground; rated module supply.
+   Serial login disabled, serial hardware enabled, /dev/serial0 at 9600 baud.
+
+TRAINING FROM INTERNET - AUTOMATIC AND REPRODUCIBLE
+The training pipeline uses UCI Daily and Sports Activities for activity and
+PhysioNet BUT PPG 2.0 for optical-quality research. About 262 MB download total.
+Official URLs and pinned SHA-256 hashes are in first_time_training.py.
+Archives are streamed with limits, verified, cached, and then used for training.
+Training runs on the Windows laptop once; the portable model runs on the Pi.
+Training does not delay every boot and never trains in the sensor service.
+The delivered model has already been retrained using verified cached official
+archives. Its completion marker matches its model hash, so setup can reuse it.
+If files/marker are missing, TRAIN_ONCE.cmd downloads official archives, creates
+a NumPy environment and trains automatically. RETRAIN_FROM_INTERNET.cmd repeats
+training on demand (verified cached archives are reused if already present).
+Raw labelled source data is not included in the small ZIP.
+
+Activity evaluation: subjects 1-6 train, subjects 7-8 held out. Accuracy 90.39%,
+balanced accuracy 90.23%. Candidate must have disjoint subject groups, balanced
+accuracy >=80% and beat the majority-class baseline. Failed candidates preserve
+the existing active model. Saved evaluation/split/provenance files are included.
+Public dataset performance does not establish bracelet or children accuracy.
+The PPG candidate failed evaluation (balanced accuracy 65.86%) and remains
+disabled. No trained clinical pulse/oxygen diagnosis model is claimed. Pulse
+and oxygen use the existing experimental estimator; threshold alerts are rules.
+
+DASHBOARD SETTINGS
+Use Location & boundary to set the school centre and preview the GPS map.
+Settings & setup lets you change the pulse threshold, GPS signal-loss timer
+and Student out alert delay. The Student out badge updates immediately.
+Import private/website-settings.private.json to save shared settings, then lock
+editing. Online Pi devices reload shared settings in about 15 seconds.
+If the Pi has no Internet path, the dashboard shows UNKNOWN during the outage.
+An alternate Internet connection can carry Wi-Fi and GPS disconnect reports.
+
+AUTOMATIC RAW RECORDING
+Every boot also starts a background SQLite recorder. Per-sensor motion/optical/
+GPS columns and full packets are stored on Pi at:
+  ~/bracelet_state/sensor-dataset.sqlite3
+It keeps approximately the most recent 24h, bounded to 128 MiB of payloads;
+whichever limit is reached first removes oldest rows. Actual SQLite storage has
+some extra index/WAL overhead. On low free space it pauses and reports an error.
+A bounded queue prevents disk I/O from blocking sensor sampling. Dropped counts,
+row counts and errors appear on website. Raw samples are UNLABELLED. Model
+predictions, GPS state, timed activities or heuristic rules are not verified
+ground-truth labels and are not silently fed back into supervised training.
+To export on Pi, for example:
+  python3 ~/export_recordings.py --sensor motion --out ~/motion.jsonl
+Other --sensor values: optical, gps, all. No manual recording start is required.
+
+ALERTS AND LIMITS
+Pulse >80 BPM is your custom test rule, not a medical emergency criterion.
+Finger contact is fast; numeric estimates still need repeated optical beats.
+Early provisional pulse values cannot trigger pulse alarms. No contact clears
+estimates. Keep sensor briefly uncovered during initial contact calibration.
+Pi records active/recovered/unknown events independently of website being open.
+IMU possible-fall patterns create review-required events; they are unverified.
+Website alerts after missing fresh reports; that does not prove a student left.
+Without an Internet path, Pi cannot send a live cloud message. It buffers events
+and bounded raw uploads for replay. Ethernet or cellular can provide a different
+Internet path, but Ethernet does not mean physically inside the school.
+Website sound requires Enable alert sound and an open page; no closed-page push.
+The supplied demo rules permit anonymous reads on selected device paths.
+Use synthetic telemetry with these rules. Keep credentials outside Git.
+
+IF WEBSITE SHOWS ALL UNKNOWN / UPLOAD AGE BLANK
+This is a missing valid cloud packet, not proof all sensors failed. Run setup's
+readiness verification. On Pi, inspect (never display cloud_device.json):
+  systemctl is-active stem-bracelet.service
+  systemctl is-enabled stem-bracelet.service
+  journalctl -u stem-bracelet.service -n 40 --no-pager
+Check power, Internet, service, device identity, clock/NTP and cloud credentials.
+Indoor GPS NO FIX is different from a disconnected GPS module.
+Check automatic recovery with a controlled service restart on your own test setup.
+
+Sources:
+https://archive.ics.uci.edu/dataset/256/daily+and+sports+activities
+https://physionet.org/content/butppg/2.0.0/
+https://firebase.google.com/docs/hosting/quickstart
+
+FINAL TRAINING GUI + SMALL-AREA EXPERIMENT
+The Training & models tab is visible by default in the website navigation.
+It displays actual held-out activity accuracy 90.39%, balanced accuracy 90.23%,
+13,680 training and 4,560 test windows, preview records, and downloadable full
+split/evaluation files. This is measured source-data performance, not a real-time
+medical accuracy claim. Current model votes are displayed separately; only votes
+>=80% are accepted, lower scores are UNCERTAIN. Install this release on Pi using
+START_ALL.cmd once to obtain the structured live confidence values.
+
+Location & boundary has a 50 x 50 cm experimental square option. Choose a real
+GPS centre, preview, then save using the private settings file. Side length
+0.5m means +/-0.25m north/east of centre. This is mathematical software geometry,
+NOT reliable hardware precision or a safe-area guarantee. Stationary GPS drift
+can repeatedly cross such a small boundary. The map labels it EXPERIMENTAL.
+Satellite reception is independent of that boundary; raw satellite count is
+always preserved even outside the square. The system cannot cause the GPS
+module to lose satellites when outside an arbitrary 50cm area. For dependable
+sub-metre local positioning, an appropriate local positioning system is needed.
+GPS accuracy reference: https://archive.gps.gov/systems/gps/performance/accuracy/
+
+PULSE DISPLAY HOLD
+Stable (non-provisional) readings strictly below 80 BPM are sampled and held on
+the website for 60 seconds, then refreshed from the latest live estimate. A live
+value >=80 bypasses the hold immediately. Finger removal, invalid estimates or
+stale/offline data clear it. Provisional estimates are never held. A countdown
+and the live raw pulse estimate remain visible; alarms always use live data.
+The hold is per browser session and resets when the page reloads. No Pi update
+is required for the website-only display rule.
+
+PULSE MAIN DISPLAY LIMIT
+The main pulse card shows 100+ for any estimate above 100, with the exact live
+value underneath and in alerts. Actual readings are never altered or capped in
+raw data, recording or alarm decisions. Main card no longer displays rule text.
+Above 80 still triggers the live pulse rule; strictly below 80 holds for 60s and
+does not trigger this high-pulse alarm. Contact loss and stale data clear it.
+
+PI CONNECTION INDICATOR
+The dashboard displays sensor readings for reports up to 5 seconds old.
+For a previously received report, PI CONNECTED can remain visible up to
+8 seconds, then PI RECONNECTING appears while the preview retries.
+With Firebase reachable, PI DISCONNECTED appears after 15 seconds without
+a report. Browser or Firebase outages have their own connection messages.
+The dashboard recovers automatically. On the Pi, the Firebase uploader
+prioritizes a fresh reading while replaying queued uploads.

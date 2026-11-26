@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "completed_epoch": 1795418738.6784694,
+  "activity_accepted": true,
+  "activity_sha256": "27479d9f2f0f5da0c1f2c4aa362eeb0d6cc3bbb0b3a663b5f99041799f4d3c60",
+  "activity_accuracy": 0.9039473684210526,
+  "activity_balanced_accuracy": 0.9022916666666666,
+  "ppg_accepted": false,
+  "source_hashes": {
+    "dsads.zip": "f42ad7744ecf14151c9fa3a86dfb5b24de9d7cb7ffe956ef5de242983459c77e",
+    "butppg.zip": "9b910fc884f63eca1c5d3a00c5710f838e0053dce94f8a02196bd0adc2ffa33c"
+  }
+}

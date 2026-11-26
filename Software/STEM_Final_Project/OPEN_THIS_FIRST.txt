@@ -1,0 +1,12 @@
+STEM FINAL PROJECT - COMPLETE SOURCE
+
+Raspberry Pi service, Firebase web dashboard, trained models and tests.
+
+Windows preview: run START_FIREBASE_WEB.cmd (requires Python 3 with py).
+Tests: run RUN_PROJECT_TESTS.cmd (Python 3 and Node.js).
+Provision a new Pi: supply private/firebase.pi.json and run START_ALL.cmd with your Pi SSH target.
+Update an existing Pi: run UPDATE_PI.cmd with your Pi SSH target.
+Hosting: configure firebase/web/config.json locally, then run DEPLOY_WEBSITE.cmd with your project ID.
+
+See README.md for setup and BOOT_AND_TRAIN_GUIDE.txt for runtime details.
+Supply browser settings and authorized device credentials locally.

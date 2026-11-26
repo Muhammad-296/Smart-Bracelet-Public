@@ -1,0 +1,6 @@
+const assert=require('node:assert/strict');
+(async()=>{const {defaults,boundaryMetrics,snapshot,validate}=await import('../firebase/web/core.mjs');const d=6371000*Math.PI/180,c={...defaults,boundary_enabled:true,boundary_shape:'square',square_side_m:.5,lat:30,lon:31};
+assert(!boundaryMetrics(c,30+.2/d,31+.2/(d*Math.cos(Math.PI/6))).outside);assert(boundaryMetrics(c,30+.26/d,31).outside);
+const p={gps_tone:'ok',gps_status:'Connected',lat:30+.26/d,lon:31,satellites:8};const s=snapshot({captured_epoch:100,received_ms:100000,payload_json:JSON.stringify(p)},101,c);assert.equal(s.presence,'UNKNOWN');assert(s.geometry.experimental);assert.equal(s.p.satellites,8);assert.equal(s.gps,'CONNECTED');assert(s.geometry.outside);
+assert.equal(validate({...defaults}).boundary_shape,'square');const t=require('../firebase/web/training/summary.json');assert(t.activity.accuracy>.8);assert(t.activity.balanced_accuracy>.8);assert(t.activity.train_subjects.every(x=>!t.activity.test_subjects.includes(x)));assert(t.ppg.balanced_accuracy<.8);assert(t.sample_records.length>0);
+console.log('PASS: square geometry, real satellite count preserved, experimental map and actual >80% evaluation with disjoint subject split');})();

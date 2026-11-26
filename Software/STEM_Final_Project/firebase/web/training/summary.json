@@ -1,0 +1,240 @@
+{
+  "activity": {
+    "task": "activity",
+    "train_windows": 13680,
+    "test_windows": 4560,
+    "train_subjects": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "test_subjects": [
+      "7",
+      "8"
+    ],
+    "accuracy": 0.9039473684210526,
+    "balanced_accuracy": 0.9022916666666666,
+    "majority_class_baseline": 0.42105263157894735,
+    "classification": {
+      "other": {
+        "precision": 0.9126321647189761,
+        "recall": 0.8541666666666666,
+        "f1": 0.8824320688727469,
+        "support": 1920
+      },
+      "running": {
+        "precision": 0.7573529411764706,
+        "recall": 0.8583333333333333,
+        "f1": 0.8046874999999999,
+        "support": 240
+      },
+      "stationary": {
+        "precision": 0.9417555373256767,
+        "recall": 0.9566666666666667,
+        "f1": 0.9491525423728813,
+        "support": 1200
+      },
+      "walking": {
+        "precision": 0.8867924528301887,
+        "recall": 0.94,
+        "f1": 0.912621359223301,
+        "support": 1200
+      }
+    },
+    "confusion_matrix": [
+      [
+        1640,
+        66,
+        71,
+        143
+      ],
+      [
+        34,
+        206,
+        0,
+        0
+      ],
+      [
+        51,
+        0,
+        1148,
+        1
+      ],
+      [
+        72,
+        0,
+        0,
+        1128
+      ]
+    ],
+    "classes": [
+      "other",
+      "running",
+      "stationary",
+      "walking"
+    ],
+    "note": "Fixed subject split, no tuning on held-out subjects. Adult public dataset; bracelet/children accuracy unmeasured."
+  },
+  "ppg": {
+    "task": "ppg_quality",
+    "train_windows": 2772,
+    "test_windows": 1068,
+    "train_subjects": [
+      "112",
+      "113",
+      "114",
+      "115",
+      "116",
+      "117",
+      "118",
+      "119",
+      "120",
+      "121",
+      "122",
+      "123",
+      "124",
+      "125",
+      "126",
+      "127",
+      "128",
+      "129",
+      "130",
+      "131",
+      "132",
+      "133",
+      "134",
+      "135",
+      "136",
+      "137",
+      "138",
+      "139"
+    ],
+    "test_subjects": [
+      "140",
+      "141",
+      "142",
+      "143",
+      "144",
+      "145",
+      "146",
+      "147",
+      "148",
+      "149"
+    ],
+    "accuracy": 0.6947565543071161,
+    "balanced_accuracy": 0.658624690186152,
+    "majority_class_baseline": 0.7247191011235955,
+    "classification": {
+      "poor_waveform": {
+        "precision": 0.8218390804597702,
+        "recall": 0.7390180878552972,
+        "f1": 0.7782312925170068,
+        "support": 774
+      },
+      "usable_waveform": {
+        "precision": 0.45698924731182794,
+        "recall": 0.5782312925170068,
+        "f1": 0.5105105105105104,
+        "support": 294
+      }
+    },
+    "confusion_matrix": [
+      [
+        572,
+        202
+      ],
+      [
+        124,
+        170
+      ]
+    ],
+    "classes": [
+      "poor_waveform",
+      "usable_waveform"
+    ],
+    "note": "Fixed subject split, no tuning on held-out subjects. Adult public dataset; bracelet/children accuracy unmeasured."
+  },
+  "dataset": "UCI Daily and Sports Activities",
+  "training_completed": true,
+  "minimum_prediction_confidence": 0.8,
+  "sample_records": [
+    {
+      "source_id": "data/a01/p1/s01.txt:RA",
+      "subject": "1",
+      "label": "stationary",
+      "partition": "train"
+    },
+    {
+      "source_id": "data/a01/p1/s01.txt:LA",
+      "subject": "1",
+      "label": "stationary",
+      "partition": "train"
+    },
+    {
+      "source_id": "data/a01/p1/s02.txt:RA",
+      "subject": "1",
+      "label": "stationary",
+      "partition": "train"
+    },
+    {
+      "source_id": "data/a01/p1/s02.txt:LA",
+      "subject": "1",
+      "label": "stationary",
+      "partition": "train"
+    },
+    {
+      "source_id": "data/a01/p1/s03.txt:RA",
+      "subject": "1",
+      "label": "stationary",
+      "partition": "train"
+    },
+    {
+      "source_id": "data/a01/p1/s03.txt:LA",
+      "subject": "1",
+      "label": "stationary",
+      "partition": "train"
+    },
+    {
+      "source_id": "data/a01/p7/s01.txt:RA",
+      "subject": "7",
+      "label": "stationary",
+      "partition": "test"
+    },
+    {
+      "source_id": "data/a01/p7/s01.txt:LA",
+      "subject": "7",
+      "label": "stationary",
+      "partition": "test"
+    },
+    {
+      "source_id": "data/a01/p7/s02.txt:RA",
+      "subject": "7",
+      "label": "stationary",
+      "partition": "test"
+    },
+    {
+      "source_id": "data/a01/p7/s02.txt:LA",
+      "subject": "7",
+      "label": "stationary",
+      "partition": "test"
+    },
+    {
+      "source_id": "data/a01/p7/s03.txt:RA",
+      "subject": "7",
+      "label": "stationary",
+      "partition": "test"
+    },
+    {
+      "source_id": "data/a01/p7/s03.txt:LA",
+      "subject": "7",
+      "label": "stationary",
+      "partition": "test"
+    }
+  ],
+  "total_windows": 18240,
+  "source_url": "https://archive.ics.uci.edu/dataset/256/daily+and+sports+activities",
+  "note": "Measured held-out adult source-dataset accuracy; bracelet/children accuracy unmeasured. Votes are uncalibrated, not correctness probability."
+}

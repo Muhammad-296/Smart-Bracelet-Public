@@ -1,0 +1,79 @@
+{
+  "task": "ppg_quality",
+  "train_windows": 2772,
+  "test_windows": 1068,
+  "train_subjects": [
+    "112",
+    "113",
+    "114",
+    "115",
+    "116",
+    "117",
+    "118",
+    "119",
+    "120",
+    "121",
+    "122",
+    "123",
+    "124",
+    "125",
+    "126",
+    "127",
+    "128",
+    "129",
+    "130",
+    "131",
+    "132",
+    "133",
+    "134",
+    "135",
+    "136",
+    "137",
+    "138",
+    "139"
+  ],
+  "test_subjects": [
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147",
+    "148",
+    "149"
+  ],
+  "accuracy": 0.6947565543071161,
+  "balanced_accuracy": 0.658624690186152,
+  "majority_class_baseline": 0.7247191011235955,
+  "classification": {
+    "poor_waveform": {
+      "precision": 0.8218390804597702,
+      "recall": 0.7390180878552972,
+      "f1": 0.7782312925170068,
+      "support": 774
+    },
+    "usable_waveform": {
+      "precision": 0.45698924731182794,
+      "recall": 0.5782312925170068,
+      "f1": 0.5105105105105104,
+      "support": 294
+    }
+  },
+  "confusion_matrix": [
+    [
+      572,
+      202
+    ],
+    [
+      124,
+      170
+    ]
+  ],
+  "classes": [
+    "poor_waveform",
+    "usable_waveform"
+  ],
+  "note": "Fixed subject split, no tuning on held-out subjects. Adult public dataset; bracelet/children accuracy unmeasured."
+}

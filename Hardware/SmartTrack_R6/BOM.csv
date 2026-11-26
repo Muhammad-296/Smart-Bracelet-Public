@@ -1,0 +1,7 @@
+"Reference","Value","Footprint","Quantity"
+"J1","PI 5V INPUT","SmartTrack:J1_R5","1"
+"J2","I2C GND SDA SCL","SmartTrack:J2_R5","1"
+"J3","UART GND RX TX","SmartTrack:J3_R5","1"
+"J5","MPU6050 5V MODULE","SmartTrack:J5_R5","1"
+"J6","EXTERNAL MAX30102 5V MODULE","SmartTrack:J6_R5","1"
+"J7","GPS 5V MODULE","SmartTrack:J7_R5","1"

@@ -1,0 +1,14 @@
+const assert=require('node:assert/strict');
+(async()=>{const {defaults,validate,snapshot,Decisions,distance}=await import('../firebase/web/core.mjs');
+const p={device_id:'bracelet-01',heart_rate:81,optical_contact:true,optical_status:'Connected',motion_status:'Connected',gps_status:'Connected',gps_tone:'ok',lat:30,lon:31};
+const node=()=>({payload_json:JSON.stringify(p),captured_epoch:100,received_ms:100000});
+assert(snapshot(node(),101).pulseAlert);p.pulse_provisional=true;assert(!snapshot(node(),101).pulseAlert);p.pulse_provisional=false;p.heart_rate=80;assert(!snapshot(node(),101).pulseAlert);p.heart_rate=90;p.optical_contact=false;assert(!snapshot(node(),101).pulseAlert);p.optical_contact=true;
+assert(!snapshot(node(),106).fresh);assert(!snapshot(node(),90).fresh);assert.equal(snapshot(null,100).presence,'UNKNOWN');
+const cfg={...defaults,boundary_enabled:true,lat:30,lon:31,radius_m:30};assert.equal(snapshot(node(),101,cfg).geometry.outside,false);p.lat=30.001;assert.equal(snapshot(node(),101,cfg).geometry.outside,true);p.gps_tone='warning';assert.equal(snapshot(node(),101,cfg).presence,'UNKNOWN');
+const dec=new Decisions(),s={fresh:true,pulseAlert:true,outside:false};
+assert.deepEqual(dec.update(s,defaults,1),['pulse']);
+dec.reset();
+assert.deepEqual(dec.update(s,{...defaults,pulse_hold_s:3},1),[]);assert.deepEqual(dec.update(s,{...defaults,pulse_hold_s:3},4),['pulse']);dec.update({...s,fresh:false},defaults,5);assert.deepEqual(dec.update(s,{...defaults,pulse_hold_s:3},6),[]);
+assert.throws(()=>validate({...defaults,radius_m:0}));assert.equal(distance(30,31,30,31),0);
+const rules=require('../firebase/database.rules.json').rules;assert.equal(rules['.write'],false);assert.equal(rules.access['.read'],false);assert(!JSON.stringify(rules).includes('teacher'));assert(rules.devices.$device.settings['.write'].includes('writer'));assert.equal(rules.devices.$device.latest['.read'],"$device === 'bracelet-01'");
+console.log('PASS: fresh/stale/future data, contact, >80 immediate alarm, GPS no-fix, holds, settings validation, and public-read/private-write rules');})();

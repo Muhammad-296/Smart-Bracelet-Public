@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict');
+(async()=>{const {PulseHold,snapshot,defaults,pulseDisplay}=await import('../firebase/web/core.mjs');
+assert.equal(pulseDisplay(120),'100+');assert.equal(pulseDisplay(100),'100.0');assert.equal(pulseDisplay(null),'—');
+const h=new PulseHold(),s={fresh:true,p:{heart_rate:72,optical_contact:true,optical_status:'Connected'}};
+assert.equal(h.update(s,0).duration,30);s.p.heart_rate=76;assert.equal(h.update(s,29).value,72);assert.equal(h.update(s,30).value,76);
+s.p.heart_rate=85;assert.equal(h.update(s,31).value,85);assert.equal(h.update(s,31).duration,60);s.p.heart_rate=89;assert.equal(h.update(s,90).value,85);assert.equal(h.update(s,91).value,89);
+s.p.heart_rate=120;assert.equal(h.update(s,92).value,120);assert.equal(pulseDisplay(h.update(s,92).value),'100+');
+const node={captured_epoch:100,received_ms:100000,payload_json:JSON.stringify(s.p)};assert(snapshot(node,101,defaults).pulseAlert);
+s.p.heart_rate=75;assert.equal(h.update(s,100).value,120);assert.equal(h.update(s,152).value,75);assert.equal(h.update(s,152).duration,30);
+s.p.optical_contact=false;assert.equal(h.update(s,153).value,null);s.p.optical_contact=true;s.p.heart_rate=80;assert.equal(h.update(s,154).duration,30);
+s.p.pulse_provisional=true;assert(!h.update(s,155).held);s.p.pulse_provisional=false;h.update(s,156);s.fresh=false;assert.equal(h.update(s,157).value,null);
+s.fresh=true;s.p.heart_rate=null;assert.equal(h.update(s,158).value,null);
+console.log('PASS: 30s normal / 60s elevated display holds; upward crossings immediate; raw alerts; overflow and contact/stale clearing');})();

@@ -1,0 +1,24 @@
+Drill report for SmartTrack.kicad_pcb
+Created on 2026-11-26T11:44:37
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'SmartTrack-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  1.000mm  0.0394"  (24 holes))
+    T2  1.300mm  0.0512"  (2 holes))
+
+    Total plated holes count 26
+
+
+Drill file 'SmartTrack-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  3.400mm  0.1339"  (4 holes))
+
+    Total unplated holes count 4

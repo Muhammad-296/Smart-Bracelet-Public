@@ -1,0 +1,42 @@
+{
+  "revision": "R6",
+  "board_mm": [
+    85,
+    56
+  ],
+  "corner_radius_mm": 3,
+  "board_thickness_mm": 1.6,
+  "mounting_hole_diameter_mm": 3.4,
+  "mounting_holes_from_top_left_mm": {
+    "H2": [
+      61.5,
+      3.5
+    ],
+    "H3": [
+      3.5,
+      52.5
+    ],
+    "H4": [
+      61.5,
+      52.5
+    ],
+    "H1": [
+      3.5,
+      3.5
+    ]
+  },
+  "hole_pitch_mm": [
+    58,
+    49
+  ],
+  "screw_envelope_mm": 6,
+  "bottom_track_count": 47,
+  "copper_spacing_rule_mm": 0.5,
+  "copper_edge_rule_mm": 0.5,
+  "retained_netlist_matches": true,
+  "kicad": "10.0.8",
+  "drc_violations": 0,
+  "erc_violations": 0,
+  "unconnected_pads": 0,
+  "schematic_parity_issues": 0
+}

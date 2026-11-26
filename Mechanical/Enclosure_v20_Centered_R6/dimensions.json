@@ -1,0 +1,322 @@
+{
+  "name": "SmartTrack_v20_Centered_R6",
+  "length": 140,
+  "width": 100,
+  "height": 80,
+  "clear_internal_height": 80,
+  "wall": 2.5,
+  "corner_radius": 10,
+  "post_x": 62.0,
+  "post_y": 44.0,
+  "tab_x": 45.0,
+  "tab_y": 53.0,
+  "slot_y": 54.0,
+  "lower_spacer": 25,
+  "upper_spacer": 25,
+  "pi_bottom": 25,
+  "pi_top": 26.6,
+  "upper_pcb_bottom": 51.6,
+  "upper_pcb_top": 53.2,
+  "upper_pcb_length": 85,
+  "upper_pcb_width": 56,
+  "pcb_thickness_assumed": 1.6,
+  "heart_rate_nominal_opening": [
+    20.35,
+    14.37
+  ],
+  "antenna_nominal_opening": [
+    18.85,
+    5.8
+  ],
+  "heart_rate_center": [
+    -27,
+    -15
+  ],
+  "antenna_center": [
+    27,
+    -15
+  ],
+  "status": "CAD clearance study for straight plugs. Verify actual cable fit in a print.",
+  "antenna_mounting_holes": false,
+  "heart_rate_mounting_holes": false,
+  "corner_boss_diameter": 16,
+  "corner_boss_radius": 8,
+  "corner_post_thread": "M3 x 0.5",
+  "corner_post_pilot_diameter": 2.5,
+  "corner_gussets": 16,
+  "gussets_per_boss": 2,
+  "gusset_wall_reach": 8,
+  "gusset_top_height": 8,
+  "gusset_bottom_height": 6,
+  "corner_boss_clipped_to_outer_outline": true,
+  "strap_style": "22mm smartwatch spring bar, two bands, open-flat references",
+  "lug_gap": 22.4,
+  "lug_ear_thickness": 3.6,
+  "lug_bore_diameter": 1.2,
+  "lug_axis_y": 55.0,
+  "lug_axis_z": 3.5,
+  "lug_overall_width_y": 118,
+  "pi_center_xy": [
+    0,
+    0
+  ],
+  "upper_pcb_center_xy": [
+    0,
+    0
+  ],
+  "pi_mount_x": [
+    -39,
+    19
+  ],
+  "upper_pcb_mount_x": [
+    -39,
+    19
+  ],
+  "board_mount_y": [
+    -24.5,
+    24.5
+  ],
+  "general_screw_nominal_diameter": 3,
+  "m3_clearance_diameter": 3.4,
+  "m3_tap_pilot_diameter": 2.5,
+  "pi_stud_thread": "M2.5",
+  "pi_hole_diameter": 2.75,
+  "housing_through_pilots": 8,
+  "housing_pilot_entry_diameter": 3.5,
+  "housing_pilot_entry_depth": 0.5,
+  "lid_accent_depth": 0.4,
+  "lid_accent_width": 1.8,
+  "lid_accents": [
+    [
+      98,
+      0,
+      -33.5,
+      0
+    ],
+    [
+      98,
+      0,
+      33.5,
+      0
+    ],
+    [
+      52,
+      -57.5,
+      0,
+      90
+    ],
+    [
+      52,
+      57.5,
+      0,
+      90
+    ]
+  ],
+  "side_accent_depth": 0.35,
+  "side_accent_length": 92,
+  "side_accent_height": 5,
+  "side_accent_center_z": 51,
+  "pi_corner_radius": 3.0,
+  "pi_hole_diameter_tolerance": 0.05,
+  "pi_ports": [
+    {
+      "name": "Micro_USB",
+      "side": "front",
+      "center": -31.9,
+      "face": -28.6,
+      "body": [
+        -35.65,
+        -28.15,
+        -28.6,
+        -23.29
+      ],
+      "height": 3.3,
+      "plug_width": 14,
+      "plug_height": 10,
+      "plug_levels": [
+        1.7
+      ]
+    },
+    {
+      "name": "HDMI",
+      "side": "front",
+      "center": -10.5,
+      "face": -29.5,
+      "body": [
+        -17.75,
+        -3.25,
+        -29.5,
+        -17.35
+      ],
+      "height": 6.5,
+      "plug_width": 24,
+      "plug_height": 14,
+      "plug_levels": [
+        3.25
+      ]
+    },
+    {
+      "name": "AV",
+      "side": "front",
+      "center": 11,
+      "face": -30.5,
+      "body": [
+        7.5,
+        14.5,
+        -28,
+        -15.5
+      ],
+      "height": 6,
+      "plug_width": 14,
+      "plug_height": 14,
+      "plug_levels": [
+        3
+      ]
+    },
+    {
+      "name": "RJ45",
+      "side": "right",
+      "center": -17.75,
+      "face": 44.5,
+      "body": [
+        23.15,
+        44.5,
+        -25.505,
+        -9.995
+      ],
+      "height": 13.5,
+      "plug_width": 19,
+      "plug_height": 17,
+      "plug_levels": [
+        6.5
+      ]
+    },
+    {
+      "name": "USB_A_bank_1",
+      "side": "right",
+      "center": 1,
+      "face": 44.5,
+      "body": [
+        26.8,
+        44.5,
+        -6.35,
+        7.57
+      ],
+      "height": 16,
+      "plug_width": 16,
+      "plug_height": 7.5,
+      "plug_levels": [
+        5,
+        13
+      ]
+    },
+    {
+      "name": "USB_A_bank_2",
+      "side": "right",
+      "center": 19,
+      "face": 44.5,
+      "body": [
+        26.8,
+        44.5,
+        11.65,
+        25.57
+      ],
+      "height": 16,
+      "plug_width": 16,
+      "plug_height": 7.5,
+      "plug_levels": [
+        5,
+        13
+      ]
+    }
+  ],
+  "front_port_window": {
+    "center": -10.5,
+    "z": 29.5,
+    "width": 65,
+    "height": 26,
+    "radius": 4
+  },
+  "right_port_window": {
+    "center": 0.5,
+    "z": 32,
+    "width": 64,
+    "height": 34,
+    "radius": 4
+  },
+  "upper_pcb_source": "SmartTrack R6 KiCad board-only STEP, projected outline and drills at 1.6 mm nominal thickness",
+  "upper_pcb_connectors": [
+    {
+      "ref": "J1",
+      "center_xy": [
+        -5.955,
+        -19.695
+      ],
+      "size": [
+        11.17,
+        10.81
+      ],
+      "height": 9
+    },
+    {
+      "ref": "J2",
+      "center_xy": [
+        -35.525,
+        12.935
+      ],
+      "size": [
+        3.55,
+        8.65
+      ],
+      "height": 8.5
+    },
+    {
+      "ref": "J3",
+      "center_xy": [
+        38.475,
+        12.935
+      ],
+      "size": [
+        3.55,
+        8.65
+      ],
+      "height": 8.5
+    },
+    {
+      "ref": "J5",
+      "center_xy": [
+        9.525,
+        6.875
+      ],
+      "size": [
+        3.55,
+        21.35
+      ],
+      "height": 8.5
+    },
+    {
+      "ref": "J6",
+      "center_xy": [
+        38.525,
+        -6.95
+      ],
+      "size": [
+        3.55,
+        13.7
+      ],
+      "height": 8.5
+    },
+    {
+      "ref": "J7",
+      "center_xy": [
+        30.248,
+        12.645
+      ],
+      "size": [
+        3.55,
+        13.7
+      ],
+      "height": 8.5
+    }
+  ]
+}

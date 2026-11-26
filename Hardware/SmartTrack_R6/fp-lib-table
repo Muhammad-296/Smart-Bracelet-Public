@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "SmartTrack")(type "KiCad")(uri "${KIPRJMOD}/SmartTrack.pretty")(options "")(descr "R5 dual supply home etch pads")))

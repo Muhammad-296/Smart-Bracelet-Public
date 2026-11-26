@@ -1,0 +1,243 @@
+{
+  "sources": {
+    "dsads.zip": "https://archive.ics.uci.edu/static/public/256/daily+and+sports+activities.zip",
+    "butppg.zip": "https://physionet.org/static/published-projects/butppg/brno-university-of-technology-smartphone-ppg-database-2.0.0.zip"
+  },
+  "seed": 42,
+  "numpy_version": "2.5.5",
+  "algorithm": "60 bootstrap randomized CART trees; depth 10; min leaf 8; 16 random thresholds; sqrt features",
+  "activity_mapping": {
+    "1": "stationary",
+    "2": "stationary",
+    "3": "stationary",
+    "4": "stationary",
+    "7": "stationary",
+    "5": "walking",
+    "6": "walking",
+    "9": "walking",
+    "10": "walking",
+    "11": "walking",
+    "12": "running"
+  },
+  "unlisted_activities": "other",
+  "artifacts": {
+    "dsads.zip": {
+      "sha256": "f42ad7744ecf14151c9fa3a86dfb5b24de9d7cb7ffe956ef5de242983459c77e",
+      "bytes": 170800010
+    },
+    "butppg.zip": {
+      "sha256": "9b910fc884f63eca1c5d3a00c5710f838e0053dce94f8a02196bd0adc2ffa33c",
+      "bytes": 90951417
+    }
+  },
+  "ppg_excluded_malformed_headers": [
+    "100001",
+    "100002",
+    "100003",
+    "100004",
+    "101001",
+    "101002",
+    "101003",
+    "101004",
+    "102001",
+    "102002",
+    "102003",
+    "102004",
+    "103001",
+    "103002",
+    "103003",
+    "103004",
+    "104001",
+    "104002",
+    "104003",
+    "104004",
+    "105001",
+    "105002",
+    "105003",
+    "105004",
+    "106001",
+    "106002",
+    "106003",
+    "106004",
+    "107001",
+    "107002",
+    "107003",
+    "107004",
+    "108001",
+    "108002",
+    "108003",
+    "108004",
+    "109001",
+    "109002",
+    "109003",
+    "109004",
+    "110001",
+    "110002",
+    "110003",
+    "110004",
+    "111001",
+    "111002",
+    "111003",
+    "111004"
+  ],
+  "reports": [
+    {
+      "task": "activity",
+      "train_windows": 13680,
+      "test_windows": 4560,
+      "train_subjects": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "test_subjects": [
+        "7",
+        "8"
+      ],
+      "accuracy": 0.9039473684210526,
+      "balanced_accuracy": 0.9022916666666666,
+      "majority_class_baseline": 0.42105263157894735,
+      "classification": {
+        "other": {
+          "precision": 0.9126321647189761,
+          "recall": 0.8541666666666666,
+          "f1": 0.8824320688727469,
+          "support": 1920
+        },
+        "running": {
+          "precision": 0.7573529411764706,
+          "recall": 0.8583333333333333,
+          "f1": 0.8046874999999999,
+          "support": 240
+        },
+        "stationary": {
+          "precision": 0.9417555373256767,
+          "recall": 0.9566666666666667,
+          "f1": 0.9491525423728813,
+          "support": 1200
+        },
+        "walking": {
+          "precision": 0.8867924528301887,
+          "recall": 0.94,
+          "f1": 0.912621359223301,
+          "support": 1200
+        }
+      },
+      "confusion_matrix": [
+        [
+          1640,
+          66,
+          71,
+          143
+        ],
+        [
+          34,
+          206,
+          0,
+          0
+        ],
+        [
+          51,
+          0,
+          1148,
+          1
+        ],
+        [
+          72,
+          0,
+          0,
+          1128
+        ]
+      ],
+      "classes": [
+        "other",
+        "running",
+        "stationary",
+        "walking"
+      ],
+      "note": "Fixed subject split, no tuning on held-out subjects. Adult public dataset; bracelet/children accuracy unmeasured."
+    },
+    {
+      "task": "ppg_quality",
+      "train_windows": 2772,
+      "test_windows": 1068,
+      "train_subjects": [
+        "112",
+        "113",
+        "114",
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125",
+        "126",
+        "127",
+        "128",
+        "129",
+        "130",
+        "131",
+        "132",
+        "133",
+        "134",
+        "135",
+        "136",
+        "137",
+        "138",
+        "139"
+      ],
+      "test_subjects": [
+        "140",
+        "141",
+        "142",
+        "143",
+        "144",
+        "145",
+        "146",
+        "147",
+        "148",
+        "149"
+      ],
+      "accuracy": 0.6947565543071161,
+      "balanced_accuracy": 0.658624690186152,
+      "majority_class_baseline": 0.7247191011235955,
+      "classification": {
+        "poor_waveform": {
+          "precision": 0.8218390804597702,
+          "recall": 0.7390180878552972,
+          "f1": 0.7782312925170068,
+          "support": 774
+        },
+        "usable_waveform": {
+          "precision": 0.45698924731182794,
+          "recall": 0.5782312925170068,
+          "f1": 0.5105105105105104,
+          "support": 294
+        }
+      },
+      "confusion_matrix": [
+        [
+          572,
+          202
+        ],
+        [
+          124,
+          170
+        ]
+      ],
+      "classes": [
+        "poor_waveform",
+        "usable_waveform"
+      ],
+      "note": "Fixed subject split, no tuning on held-out subjects. Adult public dataset; bracelet/children accuracy unmeasured."
+    }
+  ]
+}

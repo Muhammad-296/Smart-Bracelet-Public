@@ -1,0 +1,1346 @@
+{
+  "parts": {
+    "01_Main_Housing": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 89210.18681635396
+    },
+    "02_Top_Cover": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 33411.90636658132
+    },
+    "06_Curved_Sensor_Base": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 70980.84743554187
+    },
+    "35_Sensor_Retainer_TEMP_-5.5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 221.97982453900894
+    },
+    "36_Retainer_Screw_TEMP_4_-5.5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 49.71570374305848
+    },
+    "36_Retainer_Screw_TEMP_32_-5.5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 49.71570374305846
+    },
+    "35_Sensor_Retainer_TEMP_5.5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 221.97982453900894
+    },
+    "36_Retainer_Screw_TEMP_4_5.5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 49.71570374305848
+    },
+    "36_Retainer_Screw_TEMP_32_5.5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 49.71570374305846
+    },
+    "07_Pad_-46.0_-15": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 176.2743313490871
+    },
+    "07_Pad_-46.0_15": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 176.27433380820577
+    },
+    "07_Pad_46.0_-15": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 176.2743313490185
+    },
+    "07_Pad_46.0_15": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 176.27433380813744
+    },
+    "08_Watch_Strap_Long_-45.0": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 6933.93102977035
+    },
+    "46_Spring_Bar_-45.0_1": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 58.33937557716245
+    },
+    "08_Watch_Strap_Short_-45.0": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5056.490871270903
+    },
+    "46_Spring_Bar_-45.0_-1": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 58.33937557716245
+    },
+    "09_Watch_Buckle_-45.0": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 547.2743338823078
+    },
+    "47_Watch_Keeper_-45.0": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 369.1999999999999
+    },
+    "08_Watch_Strap_Long_45.0": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 6933.93102977035
+    },
+    "46_Spring_Bar_45.0_1": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 58.33937557716245
+    },
+    "08_Watch_Strap_Short_45.0": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5056.490871270903
+    },
+    "46_Spring_Bar_45.0_-1": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 58.33937557716245
+    },
+    "09_Watch_Buckle_45.0": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 547.2743338823078
+    },
+    "47_Watch_Keeper_45.0": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 369.1999999999999
+    },
+    "10_Power_Bank_Holder": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 38148.256510455154
+    },
+    "11_Power_Bank_ASSUMED": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 129725.30964914875
+    },
+    "12_Power_Bank_Retaining_Band": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 3200.000000000008
+    },
+    "37_Pi_Lower_Standoff_-39_-24.5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 481.2138290614742
+    },
+    "38_Pi_Upper_Standoff_-39_-24.5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 527.6465684815315
+    },
+    "39_Base_Stack_Screw_-39_-24.5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 85.05862109594364
+    },
+    "40_Upper_PCB_Screw_-39_-24.5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 75.73201790559895
+    },
+    "37_Pi_Lower_Standoff_-39_24.5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 481.2138290614742
+    },
+    "38_Pi_Upper_Standoff_-39_24.5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 527.6465684815315
+    },
+    "39_Base_Stack_Screw_-39_24.5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 85.05862109594364
+    },
+    "40_Upper_PCB_Screw_-39_24.5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 75.73201790559895
+    },
+    "37_Pi_Lower_Standoff_19_-24.5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 481.2138290614747
+    },
+    "38_Pi_Upper_Standoff_19_-24.5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 527.646568481532
+    },
+    "39_Base_Stack_Screw_19_-24.5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 85.05862109594364
+    },
+    "40_Upper_PCB_Screw_19_-24.5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 75.73201790559895
+    },
+    "37_Pi_Lower_Standoff_19_24.5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 481.2138290614747
+    },
+    "38_Pi_Upper_Standoff_19_24.5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 527.646568481532
+    },
+    "39_Base_Stack_Screw_19_24.5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 85.05862109594364
+    },
+    "40_Upper_PCB_Screw_19_24.5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 75.73201790559895
+    },
+    "13_Pi3B_Plus_PCB_NOMINAL": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7565.625663103263
+    },
+    "14_Pi_Port_Micro_USB": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 131.42250000000007
+    },
+    "14_Pi_Port_HDMI": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1145.1374999999998
+    },
+    "14_Pi_Port_AV": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 595.6858347057704
+    },
+    "14_Pi_Port_RJ45": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 4470.369749999999
+    },
+    "14_Pi_Port_USB_A_bank_1": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 3942.1439999999993
+    },
+    "14_Pi_Port_USB_A_bank_2": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 3942.144
+    },
+    "15_GPIO_Envelope": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 2167.5
+    },
+    "16_Pi_CPU_Envelope": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 392.0
+    },
+    "18_SmartTrack_R6_Carrier": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7511.125318150123
+    },
+    "19_R6_Connector_J1": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1086.7293000000002
+    },
+    "19_R6_Connector_J2": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 261.01374999999996
+    },
+    "19_R6_Connector_J3": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 261.01374999999996
+    },
+    "19_R6_Connector_J5": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 644.23625
+    },
+    "19_R6_Connector_J6": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 413.3974999999999
+    },
+    "19_R6_Connector_J7": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 413.3975
+    },
+    "20_R6_MPU6050_Envelope": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1435.1999999999994
+    },
+    "21_R6_GPS_Envelope": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 976.8329999999995
+    },
+    "23_MAX30102_User_Footprint": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 467.88719999999944
+    },
+    "24_Optical_Sensor_Envelope": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 145.73814120077702
+    },
+    "42_GPS_Antenna_User_Footprint": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 327.99
+    },
+    "27_Button_Cap": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 136.09379375350983
+    },
+    "28_LED_Lens": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 21.205750411731103
+    },
+    "29_Lid_Screw_-62.0_-44.0": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 80.36860137617603
+    },
+    "30_Base_Screw_-62.0_-44.0": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.50576831733004
+    },
+    "29_Lid_Screw_-62.0_44.0": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 80.36860137617603
+    },
+    "30_Base_Screw_-62.0_44.0": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.50576831733004
+    },
+    "29_Lid_Screw_62.0_-44.0": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 80.36860137617603
+    },
+    "30_Base_Screw_62.0_-44.0": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.50576831733007
+    },
+    "29_Lid_Screw_62.0_44.0": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 80.36860137617603
+    },
+    "30_Base_Screw_62.0_44.0": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.50576831733007
+    },
+    "31_Power_Cable_CONCEPT": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 627.5736907270283
+    },
+    "32_Enclosure_Power_Plug": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 2112.0
+    },
+    "33_Bank_Power_Plug": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 378.0
+    }
+  },
+  "selected_checks": [
+    {
+      "a": "01_Main_Housing",
+      "b": "02_Top_Cover",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "01_Main_Housing",
+      "b": "06_Curved_Sensor_Base",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "01_Main_Housing",
+      "b": "13_Pi3B_Plus_PCB_NOMINAL",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "18_SmartTrack_R6_Carrier",
+      "b": "15_GPIO_Envelope",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "01_Main_Housing",
+      "b": "18_SmartTrack_R6_Carrier",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "02_Top_Cover",
+      "b": "23_MAX30102_User_Footprint",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "02_Top_Cover",
+      "b": "42_GPS_Antenna_User_Footprint",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "18_SmartTrack_R6_Carrier",
+      "b": "14_Pi_Port_Micro_USB",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "18_SmartTrack_R6_Carrier",
+      "b": "14_Pi_Port_HDMI",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "18_SmartTrack_R6_Carrier",
+      "b": "14_Pi_Port_AV",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "18_SmartTrack_R6_Carrier",
+      "b": "14_Pi_Port_RJ45",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "18_SmartTrack_R6_Carrier",
+      "b": "14_Pi_Port_USB_A_bank_1",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "18_SmartTrack_R6_Carrier",
+      "b": "14_Pi_Port_USB_A_bank_2",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J1",
+      "b": "01_Main_Housing",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J1",
+      "b": "02_Top_Cover",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J1",
+      "b": "23_MAX30102_User_Footprint",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J1",
+      "b": "42_GPS_Antenna_User_Footprint",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J2",
+      "b": "01_Main_Housing",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J2",
+      "b": "02_Top_Cover",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J2",
+      "b": "23_MAX30102_User_Footprint",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J2",
+      "b": "42_GPS_Antenna_User_Footprint",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J3",
+      "b": "01_Main_Housing",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J3",
+      "b": "02_Top_Cover",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J3",
+      "b": "23_MAX30102_User_Footprint",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J3",
+      "b": "42_GPS_Antenna_User_Footprint",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J5",
+      "b": "01_Main_Housing",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J5",
+      "b": "02_Top_Cover",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J5",
+      "b": "23_MAX30102_User_Footprint",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J5",
+      "b": "42_GPS_Antenna_User_Footprint",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J6",
+      "b": "01_Main_Housing",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J6",
+      "b": "02_Top_Cover",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J6",
+      "b": "23_MAX30102_User_Footprint",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J6",
+      "b": "42_GPS_Antenna_User_Footprint",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J7",
+      "b": "01_Main_Housing",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J7",
+      "b": "02_Top_Cover",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J7",
+      "b": "23_MAX30102_User_Footprint",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "19_R6_Connector_J7",
+      "b": "42_GPS_Antenna_User_Footprint",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "20_R6_MPU6050_Envelope",
+      "b": "01_Main_Housing",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "20_R6_MPU6050_Envelope",
+      "b": "02_Top_Cover",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "20_R6_MPU6050_Envelope",
+      "b": "23_MAX30102_User_Footprint",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "20_R6_MPU6050_Envelope",
+      "b": "42_GPS_Antenna_User_Footprint",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "21_R6_GPS_Envelope",
+      "b": "01_Main_Housing",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "21_R6_GPS_Envelope",
+      "b": "02_Top_Cover",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "21_R6_GPS_Envelope",
+      "b": "23_MAX30102_User_Footprint",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "21_R6_GPS_Envelope",
+      "b": "42_GPS_Antenna_User_Footprint",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "06_Curved_Sensor_Base",
+      "b": "39_Base_Stack_Screw_-39_-24.5",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "18_SmartTrack_R6_Carrier",
+      "b": "40_Upper_PCB_Screw_-39_-24.5",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "13_Pi3B_Plus_PCB_NOMINAL",
+      "b": "38_Pi_Upper_Standoff_-39_-24.5",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "06_Curved_Sensor_Base",
+      "b": "39_Base_Stack_Screw_-39_24.5",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "18_SmartTrack_R6_Carrier",
+      "b": "40_Upper_PCB_Screw_-39_24.5",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "13_Pi3B_Plus_PCB_NOMINAL",
+      "b": "38_Pi_Upper_Standoff_-39_24.5",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "06_Curved_Sensor_Base",
+      "b": "39_Base_Stack_Screw_19_-24.5",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "18_SmartTrack_R6_Carrier",
+      "b": "40_Upper_PCB_Screw_19_-24.5",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "13_Pi3B_Plus_PCB_NOMINAL",
+      "b": "38_Pi_Upper_Standoff_19_-24.5",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "06_Curved_Sensor_Base",
+      "b": "39_Base_Stack_Screw_19_24.5",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "18_SmartTrack_R6_Carrier",
+      "b": "40_Upper_PCB_Screw_19_24.5",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "13_Pi3B_Plus_PCB_NOMINAL",
+      "b": "38_Pi_Upper_Standoff_19_24.5",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "35_Sensor_Retainer_TEMP_-5.5",
+      "b": "36_Retainer_Screw_TEMP_4_-5.5",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "35_Sensor_Retainer_TEMP_-5.5",
+      "b": "36_Retainer_Screw_TEMP_32_-5.5",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "35_Sensor_Retainer_TEMP_5.5",
+      "b": "36_Retainer_Screw_TEMP_4_5.5",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "35_Sensor_Retainer_TEMP_5.5",
+      "b": "36_Retainer_Screw_TEMP_32_5.5",
+      "overlap_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "01_Main_Housing",
+      "b": "37_Pi_Lower_Standoff_-39_-24.5",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "01_Main_Housing",
+      "b": "37_Pi_Lower_Standoff_-39_24.5",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "01_Main_Housing",
+      "b": "37_Pi_Lower_Standoff_19_-24.5",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "a": "01_Main_Housing",
+      "b": "37_Pi_Lower_Standoff_19_24.5",
+      "overlap_mm3": 0.0,
+      "pass": true
+    }
+  ],
+  "housing_hole_checks": [
+    {
+      "side": "bottom",
+      "center_xy_mm": [
+        -62.0,
+        -44.0
+      ],
+      "boss_depth_mm": 6,
+      "through_pilot_open": true,
+      "entry_chamfer_open": true,
+      "pilot_wall_present": true
+    },
+    {
+      "side": "top",
+      "center_xy_mm": [
+        -62.0,
+        -44.0
+      ],
+      "boss_depth_mm": 8,
+      "through_pilot_open": true,
+      "entry_chamfer_open": true,
+      "pilot_wall_present": true
+    },
+    {
+      "side": "bottom",
+      "center_xy_mm": [
+        -62.0,
+        44.0
+      ],
+      "boss_depth_mm": 6,
+      "through_pilot_open": true,
+      "entry_chamfer_open": true,
+      "pilot_wall_present": true
+    },
+    {
+      "side": "top",
+      "center_xy_mm": [
+        -62.0,
+        44.0
+      ],
+      "boss_depth_mm": 8,
+      "through_pilot_open": true,
+      "entry_chamfer_open": true,
+      "pilot_wall_present": true
+    },
+    {
+      "side": "bottom",
+      "center_xy_mm": [
+        62.0,
+        -44.0
+      ],
+      "boss_depth_mm": 6,
+      "through_pilot_open": true,
+      "entry_chamfer_open": true,
+      "pilot_wall_present": true
+    },
+    {
+      "side": "top",
+      "center_xy_mm": [
+        62.0,
+        -44.0
+      ],
+      "boss_depth_mm": 8,
+      "through_pilot_open": true,
+      "entry_chamfer_open": true,
+      "pilot_wall_present": true
+    },
+    {
+      "side": "bottom",
+      "center_xy_mm": [
+        62.0,
+        44.0
+      ],
+      "boss_depth_mm": 6,
+      "through_pilot_open": true,
+      "entry_chamfer_open": true,
+      "pilot_wall_present": true
+    },
+    {
+      "side": "top",
+      "center_xy_mm": [
+        62.0,
+        44.0
+      ],
+      "boss_depth_mm": 8,
+      "through_pilot_open": true,
+      "entry_chamfer_open": true,
+      "pilot_wall_present": true
+    }
+  ],
+  "lid_accent_count": 4,
+  "side_accent_count": 2,
+  "pi_footprint": {
+    "corner_arcs": 4,
+    "hole_centers_xy": [
+      [
+        -39.0,
+        -24.5
+      ],
+      [
+        -39.0,
+        24.5
+      ],
+      [
+        19.0,
+        -24.5
+      ],
+      [
+        19.0,
+        24.5
+      ]
+    ]
+  },
+  "r6_footprint": {
+    "hole_centers_xy": [
+      [
+        -39.0,
+        -24.5
+      ],
+      [
+        -39.0,
+        24.5
+      ],
+      [
+        19.0,
+        -24.5
+      ],
+      [
+        19.0,
+        24.5
+      ]
+    ],
+    "holes_total": 30,
+    "center_xy": [
+      0,
+      0
+    ]
+  },
+  "cable_insertion_paths": [
+    {
+      "port": "Micro_USB_1",
+      "side": "front",
+      "socket_center_z_mm": 28.3,
+      "socket_recess_mm": 21.4,
+      "plug_body_limit_mm": [
+        14,
+        10
+      ],
+      "extra_clearance_each_side_mm": 1,
+      "blocked_by": []
+    },
+    {
+      "port": "HDMI_1",
+      "side": "front",
+      "socket_center_z_mm": 29.85,
+      "socket_recess_mm": 20.5,
+      "plug_body_limit_mm": [
+        24,
+        14
+      ],
+      "extra_clearance_each_side_mm": 1,
+      "blocked_by": []
+    },
+    {
+      "port": "AV_1",
+      "side": "front",
+      "socket_center_z_mm": 29.6,
+      "socket_recess_mm": 19.5,
+      "plug_body_limit_mm": [
+        14,
+        14
+      ],
+      "extra_clearance_each_side_mm": 1,
+      "blocked_by": []
+    },
+    {
+      "port": "RJ45_1",
+      "side": "right",
+      "socket_center_z_mm": 33.1,
+      "socket_recess_mm": 25.5,
+      "plug_body_limit_mm": [
+        19,
+        17
+      ],
+      "extra_clearance_each_side_mm": 1,
+      "blocked_by": []
+    },
+    {
+      "port": "USB_A_bank_1_1",
+      "side": "right",
+      "socket_center_z_mm": 31.6,
+      "socket_recess_mm": 25.5,
+      "plug_body_limit_mm": [
+        16,
+        7.5
+      ],
+      "extra_clearance_each_side_mm": 1,
+      "blocked_by": []
+    },
+    {
+      "port": "USB_A_bank_1_2",
+      "side": "right",
+      "socket_center_z_mm": 39.6,
+      "socket_recess_mm": 25.5,
+      "plug_body_limit_mm": [
+        16,
+        7.5
+      ],
+      "extra_clearance_each_side_mm": 1,
+      "blocked_by": []
+    },
+    {
+      "port": "USB_A_bank_2_1",
+      "side": "right",
+      "socket_center_z_mm": 31.6,
+      "socket_recess_mm": 25.5,
+      "plug_body_limit_mm": [
+        16,
+        7.5
+      ],
+      "extra_clearance_each_side_mm": 1,
+      "blocked_by": []
+    },
+    {
+      "port": "USB_A_bank_2_2",
+      "side": "right",
+      "socket_center_z_mm": 39.6,
+      "socket_recess_mm": 25.5,
+      "plug_body_limit_mm": [
+        16,
+        7.5
+      ],
+      "extra_clearance_each_side_mm": 1,
+      "blocked_by": []
+    }
+  ],
+  "full_fit_verified": false,
+  "configuration": {
+    "name": "SmartTrack_v20_Centered_R6",
+    "length": 140,
+    "width": 100,
+    "height": 80,
+    "clear_internal_height": 80,
+    "wall": 2.5,
+    "corner_radius": 10,
+    "post_x": 62.0,
+    "post_y": 44.0,
+    "tab_x": 45.0,
+    "tab_y": 53.0,
+    "slot_y": 54.0,
+    "lower_spacer": 25,
+    "upper_spacer": 25,
+    "pi_bottom": 25,
+    "pi_top": 26.6,
+    "upper_pcb_bottom": 51.6,
+    "upper_pcb_top": 53.2,
+    "upper_pcb_length": 85,
+    "upper_pcb_width": 56,
+    "pcb_thickness_assumed": 1.6,
+    "heart_rate_nominal_opening": [
+      20.35,
+      14.37
+    ],
+    "antenna_nominal_opening": [
+      18.85,
+      5.8
+    ],
+    "heart_rate_center": [
+      -27,
+      -15
+    ],
+    "antenna_center": [
+      27,
+      -15
+    ],
+    "status": "CAD clearance study for straight plugs. Verify actual cable fit in a print.",
+    "antenna_mounting_holes": false,
+    "heart_rate_mounting_holes": false,
+    "corner_boss_diameter": 16,
+    "corner_boss_radius": 8,
+    "corner_post_thread": "M3 x 0.5",
+    "corner_post_pilot_diameter": 2.5,
+    "corner_gussets": 16,
+    "gussets_per_boss": 2,
+    "gusset_wall_reach": 8,
+    "gusset_top_height": 8,
+    "gusset_bottom_height": 6,
+    "corner_boss_clipped_to_outer_outline": true,
+    "strap_style": "22mm smartwatch spring bar, two bands, open-flat references",
+    "lug_gap": 22.4,
+    "lug_ear_thickness": 3.6,
+    "lug_bore_diameter": 1.2,
+    "lug_axis_y": 55.0,
+    "lug_axis_z": 3.5,
+    "lug_overall_width_y": 118,
+    "pi_center_xy": [
+      0,
+      0
+    ],
+    "upper_pcb_center_xy": [
+      0,
+      0
+    ],
+    "pi_mount_x": [
+      -39,
+      19
+    ],
+    "upper_pcb_mount_x": [
+      -39,
+      19
+    ],
+    "board_mount_y": [
+      -24.5,
+      24.5
+    ],
+    "general_screw_nominal_diameter": 3,
+    "m3_clearance_diameter": 3.4,
+    "m3_tap_pilot_diameter": 2.5,
+    "pi_stud_thread": "M2.5",
+    "pi_hole_diameter": 2.75,
+    "housing_through_pilots": 8,
+    "housing_pilot_entry_diameter": 3.5,
+    "housing_pilot_entry_depth": 0.5,
+    "lid_accent_depth": 0.4,
+    "lid_accent_width": 1.8,
+    "lid_accents": [
+      [
+        98,
+        0,
+        -33.5,
+        0
+      ],
+      [
+        98,
+        0,
+        33.5,
+        0
+      ],
+      [
+        52,
+        -57.5,
+        0,
+        90
+      ],
+      [
+        52,
+        57.5,
+        0,
+        90
+      ]
+    ],
+    "side_accent_depth": 0.35,
+    "side_accent_length": 92,
+    "side_accent_height": 5,
+    "side_accent_center_z": 51,
+    "pi_corner_radius": 3.0,
+    "pi_hole_diameter_tolerance": 0.05,
+    "pi_ports": [
+      {
+        "name": "Micro_USB",
+        "side": "front",
+        "center": -31.9,
+        "face": -28.6,
+        "body": [
+          -35.65,
+          -28.15,
+          -28.6,
+          -23.29
+        ],
+        "height": 3.3,
+        "plug_width": 14,
+        "plug_height": 10,
+        "plug_levels": [
+          1.7
+        ]
+      },
+      {
+        "name": "HDMI",
+        "side": "front",
+        "center": -10.5,
+        "face": -29.5,
+        "body": [
+          -17.75,
+          -3.25,
+          -29.5,
+          -17.35
+        ],
+        "height": 6.5,
+        "plug_width": 24,
+        "plug_height": 14,
+        "plug_levels": [
+          3.25
+        ]
+      },
+      {
+        "name": "AV",
+        "side": "front",
+        "center": 11,
+        "face": -30.5,
+        "body": [
+          7.5,
+          14.5,
+          -28,
+          -15.5
+        ],
+        "height": 6,
+        "plug_width": 14,
+        "plug_height": 14,
+        "plug_levels": [
+          3
+        ]
+      },
+      {
+        "name": "RJ45",
+        "side": "right",
+        "center": -17.75,
+        "face": 44.5,
+        "body": [
+          23.15,
+          44.5,
+          -25.505,
+          -9.995
+        ],
+        "height": 13.5,
+        "plug_width": 19,
+        "plug_height": 17,
+        "plug_levels": [
+          6.5
+        ]
+      },
+      {
+        "name": "USB_A_bank_1",
+        "side": "right",
+        "center": 1,
+        "face": 44.5,
+        "body": [
+          26.8,
+          44.5,
+          -6.35,
+          7.57
+        ],
+        "height": 16,
+        "plug_width": 16,
+        "plug_height": 7.5,
+        "plug_levels": [
+          5,
+          13
+        ]
+      },
+      {
+        "name": "USB_A_bank_2",
+        "side": "right",
+        "center": 19,
+        "face": 44.5,
+        "body": [
+          26.8,
+          44.5,
+          11.65,
+          25.57
+        ],
+        "height": 16,
+        "plug_width": 16,
+        "plug_height": 7.5,
+        "plug_levels": [
+          5,
+          13
+        ]
+      }
+    ],
+    "front_port_window": {
+      "center": -10.5,
+      "z": 29.5,
+      "width": 65,
+      "height": 26,
+      "radius": 4
+    },
+    "right_port_window": {
+      "center": 0.5,
+      "z": 32,
+      "width": 64,
+      "height": 34,
+      "radius": 4
+    },
+    "upper_pcb_source": "SmartTrack R6 KiCad board-only STEP, projected outline and drills at 1.6 mm nominal thickness",
+    "upper_pcb_connectors": [
+      {
+        "ref": "J1",
+        "center_xy": [
+          -5.955,
+          -19.695
+        ],
+        "size": [
+          11.17,
+          10.81
+        ],
+        "height": 9
+      },
+      {
+        "ref": "J2",
+        "center_xy": [
+          -35.525,
+          12.935
+        ],
+        "size": [
+          3.55,
+          8.65
+        ],
+        "height": 8.5
+      },
+      {
+        "ref": "J3",
+        "center_xy": [
+          38.475,
+          12.935
+        ],
+        "size": [
+          3.55,
+          8.65
+        ],
+        "height": 8.5
+      },
+      {
+        "ref": "J5",
+        "center_xy": [
+          9.525,
+          6.875
+        ],
+        "size": [
+          3.55,
+          21.35
+        ],
+        "height": 8.5
+      },
+      {
+        "ref": "J6",
+        "center_xy": [
+          38.525,
+          -6.95
+        ],
+        "size": [
+          3.55,
+          13.7
+        ],
+        "height": 8.5
+      },
+      {
+        "ref": "J7",
+        "center_xy": [
+          30.248,
+          12.645
+        ],
+        "size": [
+          3.55,
+          13.7
+        ],
+        "height": 8.5
+      }
+    ]
+  },
+  "nominal_pi_board_clear": true
+}

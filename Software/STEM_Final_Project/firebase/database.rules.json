@@ -1,0 +1,91 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "access": {
+      ".read": false,
+      ".write": false
+    },
+    "devices": {
+      "$device": {
+        "last_seen_ms": {
+          ".read": "$device === 'bracelet-01'",
+          ".write": "(auth != null && root.child('access').child($device).child('writer').val() === auth.uid && newData.exists())",
+          ".validate": "newData.isNumber() && newData.val() <= now + 5000 && newData.val() >= now - 60000"
+        },
+        "latest": {
+          ".read": "$device === 'bracelet-01'",
+          ".write": "(auth != null && root.child('access').child($device).child('writer').val() === auth.uid && ((!newData.exists() && data.child('captured_epoch').val()*1000 < now-21600000) || (newData.exists() && (!data.exists() || newData.child('captured_epoch').val() >= data.child('captured_epoch').val()))))",
+          ".validate": "newData.hasChildren(['captured_epoch','received_ms','payload_json']) && newData.child('captured_epoch').isNumber() && newData.child('received_ms').isNumber() && newData.child('payload_json').isString() && newData.child('payload_json').val().length <= 150000"
+        },
+        "packets": {
+          ".read": "($device === 'bracelet-01' || (auth != null && root.child('access').child($device).child('writer').val() === auth.uid)) && ((query.limitToFirst != null && query.limitToFirst <= 50) || (query.limitToLast != null && query.limitToLast <= 50))",
+          "$sample": {
+            ".write": "(auth != null && root.child('access').child($device).child('writer').val() === auth.uid && ((!newData.exists() && data.child('captured_epoch').val()*1000 < now-21600000) || (newData.exists() && (!data.exists() || newData.child('payload_json').val() === data.child('payload_json').val()))))",
+            ".validate": "newData.hasChildren(['captured_epoch','received_ms','payload_json']) && newData.child('captured_epoch').isNumber() && newData.child('received_ms').isNumber() && newData.child('payload_json').isString() && newData.child('payload_json').val().length <= 150000"
+          }
+        },
+        "events": {
+          ".read": "($device === 'bracelet-01' || (auth != null && root.child('access').child($device).child('writer').val() === auth.uid)) && ((query.limitToFirst != null && query.limitToFirst <= 100) || (query.limitToLast != null && query.limitToLast <= 100))",
+          "$event": {
+            ".write": "(auth != null && root.child('access').child($device).child('writer').val() === auth.uid && ((!newData.exists() && data.child('received_ms').val() < now-2592000000) || (newData.exists() && (!data.exists() || newData.child('event_json').val() === data.child('event_json').val()))))",
+            ".validate": "newData.hasChildren(['event_json','received_ms']) && newData.child('received_ms').isNumber() && newData.child('event_json').isString() && newData.child('event_json').val().length <= 8000"
+          }
+        },
+        "$other": {
+          ".validate": false
+        },
+        "settings": {
+          ".read": "$device === 'bracelet-01' || (auth != null && root.child('access').child($device).child('writer').val() === auth.uid)",
+          ".write": "auth != null && root.child('access').child($device).child('writer').val() === auth.uid && newData.exists()",
+          ".validate": "newData.hasChildren(['schema','pulse_limit','pulse_hold_s','boundary_enabled','lat','lon','radius_m','boundary_hold_s']) && (!newData.child('wifi_enabled').exists() || newData.child('wifi_enabled').val() === false || newData.child('wifi_ssid').val().length > 0)",
+          "schema": {
+            ".validate": "newData.val() === 1"
+          },
+          "pulse_limit": {
+            ".validate": "newData.isNumber() && newData.val() >= 30 && newData.val() <= 240"
+          },
+          "pulse_hold_s": {
+            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 300"
+          },
+          "boundary_hold_s": {
+            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 300"
+          },
+          "boundary_enabled": {
+            ".validate": "newData.isBoolean()"
+          },
+          "lat": {
+            ".validate": "newData.isNumber() && newData.val() >= -90 && newData.val() <= 90"
+          },
+          "lon": {
+            ".validate": "newData.isNumber() && newData.val() >= -180 && newData.val() <= 180"
+          },
+          "radius_m": {
+            ".validate": "newData.isNumber() && newData.val() >= 5 && newData.val() <= 50000"
+          },
+          "$other": {
+            ".validate": false
+          },
+          "wifi_enabled": {
+            ".validate": "newData.isBoolean()"
+          },
+          "wifi_ssid": {
+            ".validate": "newData.isString() && newData.val().length <= 32"
+          },
+          "wifi_loss_hold_s": {
+            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 300"
+          },
+          "boundary_shape": {
+            ".validate": "newData.val() === 'circle' || newData.val() === 'square'"
+          },
+          "square_side_m": {
+            ".validate": "newData.isNumber() && newData.val() >= 0.1 && newData.val() <= 100000"
+          },
+          "gps_loss_s": {
+            ".validate": "newData.isNumber() && newData.val() >= 30 && newData.val() <= 60"
+          }
+        }
+      }
+    }
+  }
+}

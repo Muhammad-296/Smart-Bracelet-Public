@@ -1,0 +1,3 @@
+(version 1)
+(rule "Home etch clearance" (constraint clearance (min 0.5mm)))
+(rule "Edge margin" (constraint edge_clearance (min 0.5mm)))

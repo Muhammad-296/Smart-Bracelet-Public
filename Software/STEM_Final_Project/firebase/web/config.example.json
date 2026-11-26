@@ -1,0 +1,5 @@
+{
+  "databaseURL": "https://your-database.example.invalid",
+  "apiKey": "replace-with-your-firebase-web-api-key",
+  "deviceId": "bracelet-01"
+}

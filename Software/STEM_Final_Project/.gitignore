@@ -1,0 +1,7 @@
+private/
+public_data/
+bracelet_state/
+cloud_device.json
+__pycache__/
+.firebase/
+*.log
