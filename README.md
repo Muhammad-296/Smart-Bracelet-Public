@@ -16,7 +16,7 @@
 | ![01](docs/media/chapters/01.png) | [System overview](#01-system-overview) | Follow the signal path from the sensors to the dashboard. |
 | ![02](docs/media/chapters/02.png) | [Electronics and wiring](Hardware/SmartTrack_R6/README.md) | Open KiCad, wire the carrier, and check fabrication files. |
 | ![03](docs/media/chapters/03.png) | [Enclosure and assembly](Mechanical/Enclosure_v20_Centered_R6/START_HERE.md) | Inspect the CAD, choose print files, and dry-fit the stack. |
-| ![04](docs/media/chapters/04.png) | [Software and dashboard](Software/STEM_Final_Project/README.md) | Set up the Pi service, preview the dashboard, and find model artifacts. |
+| ![04](docs/media/chapters/04.png) | [Software and dashboard](Software/STEM_Final_Project/README.md) | Set up the Pi service, preview the dashboard, and understand the [AI activity model](Software/STEM_Final_Project/README.md#ai-model-used-in-software). |
 | ![05](docs/media/chapters/05.png) | [Validation and troubleshooting](docs/validation.md) | Run the software checks and verify the assembled prototype in stages. |
 
 ## Physical prototype
