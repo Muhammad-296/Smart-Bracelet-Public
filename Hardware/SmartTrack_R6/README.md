@@ -1,5 +1,7 @@
 # Chapter 02 · Electronics and wiring
 
+![](../../docs/media/chapters/02-banner.png)
+
 [Documentation chapters](../../README.md#documentation-chapters) · [← System overview](../../README.md#01-system-overview) · [Enclosure and assembly →](../../Mechanical/Enclosure_v20_Centered_R6/START_HERE.md)
 
 ![Animated component-side PCB view highlighting the I²C, GPS, UART, and power connectors](../../docs/media/smarttrack-r6-connectors.gif)

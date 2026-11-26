@@ -1,5 +1,7 @@
 # Chapter 04 · Software and dashboard
 
+![](../../docs/media/chapters/04-banner.png)
+
 [Documentation chapters](../../README.md#documentation-chapters) · [← Enclosure and assembly](../../Mechanical/Enclosure_v20_Centered_R6/START_HERE.md) · [Validation and troubleshooting →](../../docs/validation.md)
 
 This chapter covers the Windows preview, Raspberry Pi service, Firebase configuration, and model files. Run the `.cmd` launchers in **Windows Command Prompt**. Run the `systemctl` commands on the **Raspberry Pi**.

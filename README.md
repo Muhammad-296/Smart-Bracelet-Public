@@ -2,9 +2,12 @@
 
 ![Animated overview of the assembled enclosure, exploded board stack, and R6 sensor carrier](docs/media/smarttrack-overview.gif)
 
-SmartTrack is a STEM wearable prototype built around a Raspberry Pi 3B+, a custom KiCad sensor carrier, and a 3D-printed enclosure. It collects motion, optical, and GPS signals, runs activity inference on the Pi, and sends telemetry to a Firebase dashboard over Wi-Fi.
+**A STEM wearable prototype with a custom sensor board, a 3D-printed enclosure, and a live dashboard.** SmartTrack collects motion, optical, and GPS signals, runs activity inference on a Raspberry Pi 3B+, and sends telemetry to Firebase over Wi-Fi.
 
-**Project visuals** · [Prototype photo](#physical-prototype) · [Play the overview](docs/media/smarttrack-overview.gif) · [Exterior render](Mechanical/Enclosure_v20_Centered_R6/Exterior_Preview.png) · [Assembly render](Mechanical/Enclosure_v20_Centered_R6/Assembly_Preview.png) · [PCB render](Hardware/SmartTrack_R6/SmartTrack_R6_Board.png)
+**Explore** · [Build guides](#documentation-chapters) · [Prototype photo](#physical-prototype) · [System diagram](#01-system-overview) · [Design files](#design-files-at-a-glance)
+
+> [!TIP]
+> Building your own unit? Start with the [wiring and power checks](Hardware/SmartTrack_R6/README.md#first-power-on), follow the [assembly sequence](Mechanical/Enclosure_v20_Centered_R6/START_HERE.md#print-and-assemble), then run the [bench checklist](docs/validation.md#verify-the-running-prototype).
 
 ## Documentation chapters
 
@@ -18,25 +21,36 @@ SmartTrack is a STEM wearable prototype built around a Raspberry Pi 3B+, a custo
 
 ## Physical prototype
 
-<a href="docs/media/smarttrack-prototype.jpeg"><img src="docs/media/smarttrack-prototype.jpeg" width="360" alt="Assembled SmartTrack enclosure and USB cable on a workbench in front of the dashboard on a laptop"></a>
+<a href="docs/media/smarttrack-prototype.jpeg"><img src="docs/media/smarttrack-prototype.jpeg" width="400" alt="Assembled SmartTrack enclosure and USB cable on a workbench in front of the dashboard on a laptop"></a>
 
-The assembled SmartTrack prototype beside the dashboard on a laptop. Select the photo to open it at full size.
+The assembled SmartTrack prototype beside the dashboard on a laptop. Select the photo to open it at full size, or compare it with the [exterior render](Mechanical/Enclosure_v20_Centered_R6/Exterior_Preview.png) and [exploded assembly](Mechanical/Enclosure_v20_Centered_R6/Assembly_Preview.png).
 
 ## 01. System overview
 
-```text
- MPU6050 motion ─────── I²C ┐
- MAX30102 optical ───── I²C ├─ R6 carrier ─ Raspberry Pi 3B+
- ATGM336H GPS ──────── UART ┘                     │
-                                        systemd sensor service
-                                         ├─ local recording
-                                         ├─ activity model and alerts
-                                         └─ queued uploads over Wi-Fi
-                                                    │
-                                       Firebase Realtime Database
-                                                    │
-                                           Browser dashboard
+```mermaid
+flowchart TD
+    Motion["MPU6050 motion"] -->|I²C| Carrier["R6 sensor carrier"]
+    Optical["MAX30102 optical"] -->|I²C| Carrier
+    GPS["ATGM336H GPS"] -->|UART| Carrier
+    Carrier --> Pi["Raspberry Pi 3B+ sensor service"]
+    Pi --> Record["Local SQLite recording"]
+    Pi --> Model["Activity inference and alerts"]
+    Pi -->|Queued uploads over Wi-Fi| Cloud["Firebase Realtime Database"]
+    Cloud --> Dashboard["Browser dashboard"]
+
+    classDef sensor fill:#10534e,stroke:#4dd4bc,color:#ffffff
+    classDef device fill:#1b4270,stroke:#82b7ff,color:#ffffff
+    classDef local fill:#4c3674,stroke:#c2a9ff,color:#ffffff
+    classDef web fill:#674510,stroke:#ffc875,color:#ffffff
+    class Motion,Optical,GPS sensor
+    class Carrier,Pi device
+    class Record,Model local
+    class Cloud,Dashboard web
 ```
+
+The R6 carrier connects the sensors to the Pi. The Pi records locally, applies activity and alert logic, and queues Wi-Fi uploads. The dashboard reads device status and telemetry from Firebase.
+
+### Design files at a glance
 
 | Layer | What it does | Main files |
 | --- | --- | --- |
@@ -47,12 +61,6 @@ The assembled SmartTrack prototype beside the dashboard on a laptop. Select the 
 
 > [!IMPORTANT]
 > SmartTrack is a prototype. Its displayed pulse and SpO₂ values include a randomized, motion-dependent baseline. Connectivity-based presence and GPS status are separate signals. Use the displayed readings and alerts for demonstrations only.
-
-### Choose a starting point
-
-- **Review the design.** Open the [PCB render](Hardware/SmartTrack_R6/SmartTrack_R6_Board.png), [exploded STEP](Mechanical/Enclosure_v20_Centered_R6/SmartTrack_Exploded_Assembly.step), and [technical drawings](Mechanical/Enclosure_v20_Centered_R6/Enclosure_v20_Dimensions.pdf).
-- **Build the prototype.** Start with the [carrier wiring](Hardware/SmartTrack_R6/README.md#wiring-from-the-pi), then follow the [print and assembly sequence](Mechanical/Enclosure_v20_Centered_R6/START_HERE.md#print-and-assemble).
-- **Try the software.** Run [the local checks](docs/validation.md#run-the-software-checks) or [preview the dashboard](Software/STEM_Final_Project/README.md#preview-the-dashboard) before provisioning a Pi.
 
 ### Repository layout
 

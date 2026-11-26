@@ -1,5 +1,7 @@
 # Chapter 05 · Validation and troubleshooting
 
+![](media/chapters/05-banner.png)
+
 [Documentation chapters](../README.md#documentation-chapters) · [← Software and dashboard](../Software/STEM_Final_Project/README.md)
 
 Use the supplied design reports and software tests as a starting point. Then check the assembled unit, its sensors, and its Firebase connection on the bench.

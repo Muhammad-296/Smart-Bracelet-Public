@@ -1,5 +1,7 @@
 # Chapter 03 · Enclosure and assembly
 
+![](../../docs/media/chapters/03-banner.png)
+
 [Documentation chapters](../../README.md#documentation-chapters) · [← Electronics and wiring](../../Hardware/SmartTrack_R6/README.md) · [Software and dashboard →](../../Software/STEM_Final_Project/README.md)
 
 ![Assembled enclosure and exploded view showing the centered Raspberry Pi and R6 carrier](Assembly_Preview.png)
