@@ -1,10 +1,10 @@
 # Smart Bracelet · SmartTrack R6
 
-![Animated overview of the assembled enclosure, exploded board stack, and R6 sensor carrier](docs/media/smarttrack-overview.gif)
+![Embedded systems & edge ml · Raspberry Pi / KiCad / Python / Firebase](assets/repository-overview.png)
 
-**A STEM wearable prototype with a custom sensor board, a 3D-printed enclosure, and a live dashboard.** SmartTrack collects motion, optical, and GPS signals, runs activity inference on a Raspberry Pi 3B+, and sends telemetry to Firebase over Wi-Fi.
+A STEM wearable prototype with a custom sensor carrier, a 3D-printed enclosure, on-device activity inference, and a live telemetry dashboard.
 
-**Explore** · [Build guides](#documentation-chapters) · [Prototype photo](#physical-prototype) · [System diagram](#01-system-overview) · [AI results](#activity-model-at-a-glance) · [Design files](#design-files-at-a-glance)
+[Build guides](#documentation-chapters) · [Prototype](#physical-prototype) · [Architecture](#01-system-overview) · [Model evaluation](#activity-model-at-a-glance) · [Design files](#design-files-at-a-glance)
 
 > [!TIP]
 > Building your own unit? Start with the [wiring and power checks](Hardware/SmartTrack_R6/README.md#first-power-on), follow the [assembly sequence](Mechanical/Enclosure_v20_Centered_R6/START_HERE.md#print-and-assemble), then run the [bench checklist](docs/validation.md#verify-the-running-prototype).
@@ -20,6 +20,8 @@
 | ![05](docs/media/chapters/05.png) | [Validation and troubleshooting](docs/validation.md) | Run the software checks and verify the assembled prototype in stages. |
 
 ## Physical prototype
+
+![Animated overview of the assembled enclosure, exploded board stack, and R6 sensor carrier](docs/media/smarttrack-overview.gif)
 
 <a href="docs/media/smarttrack-prototype.jpeg"><img src="docs/media/smarttrack-prototype.jpeg" width="400" alt="Assembled SmartTrack enclosure and USB cable on a workbench in front of the dashboard on a laptop"></a>
 
